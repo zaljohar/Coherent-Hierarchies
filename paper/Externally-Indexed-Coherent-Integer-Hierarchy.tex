@@ -1,0 +1,480 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage{amsmath,amssymb,amsthm,geometry,microtype}
+\geometry{margin=24mm}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\NE}{\operatorname{NE}}
+\newcommand{\Tr}{\operatorname{Trans}}
+\newcommand{\TC}{\operatorname{TC}}
+\newcommand{\BZF}{\mathsf{Boffa\text{-}ZF}}
+\newcommand{\Hc}{\mathsf{H}_{\mathbb Z}}
+\newcommand{\Con}{\operatorname{Con}}
+\newcommand{\Pcal}{\mathcal P}
+\title{Externally Integer-Indexed Coherent Full Power Hierarchies}
+\author{Zuhair Al-Johar\\\small University of Baghdad, Baghdad, Iraq.}
+\date{21 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We give a direct relative-consistency proof for a full ascending
+power hierarchy indexed by the external integers, with one
+memberless representative at each tier. The shift is a permutation
+of the ambient domain, coherent on the hierarchy and the identity
+elsewhere. It is not required to preserve all ambient membership.
+Assuming the consistency of ZF with Boffa's Scott-cardinal power
+shift, we construct finite windows of the hierarchy in a
+set-coded universe with urelements, and apply compactness.
+The resulting hierarchy interprets full New Foundations.
+The identity-off-hierarchy requirement is an external restriction
+on the models of a finitary first-order axiom system. We also
+prove that infinitely many additional memberless objects must
+lie outside the named tiers and the genuine empty set.
+\end{abstract}
+
+\section{Language and exact axioms}
+The signature consists of logical equality, a binary membership
+relation $\in$, a total unary function symbol $F$, a constant $z$
+for the distinguished genuine empty set, and constants $P_i,e_i$
+for every external integer $i\in\mathbb Z$. The constants name
+the tiers and their memberless representatives. All quantifiers
+range over the ambient domain; the integer subscripts are
+metalinguistic and never quantified within a sentence.
+
+The following are abbreviations, not new primitive symbols:
+\[
+\begin{aligned}
+\NE(x)&\iff \exists u\;(u\in x),\\
+x\subseteq y&\iff \forall u\;(u\in x\to u\in y),\\
+\Tr(t)&\iff \forall u\forall v\;((u\in t\land v\in u)\to v\in t),\\
+y\in\TC(x)&\iff \forall t\;((\Tr(t)\land x\subseteq t)\to y\in t).
+\end{aligned}
+\]
+The last formula expresses strict transitive descent (membership
+in every transitive container of the members of $x$). The notation
+$\exists!$ means existence of precisely one object satisfying the
+formula. A list $\vec p$ represents a finite list of parameter
+variables; its universal quantifier abbreviates the corresponding
+finite block of quantifiers.
+
+\paragraph{Axiom 1 (Distinguished empty set).}
+$\forall u\;(u\notin z)$.
+\paragraph{Axiom 2 (Nonempty extensionality).}
+\[
+\forall x\forall y\;((\NE(x)\land
+\forall u\;(u\in x\leftrightarrow u\in y))\to x=y).
+\]
+Objects with identical nonempty extensions are equal.
+\paragraph{Axiom 3 (Pairing).}
+$\forall x\forall y\exists p\forall u\;(u\in p\leftrightarrow
+(u=x\lor u=y))$.
+\paragraph{Axiom 4 (Union).}
+$\forall x\exists y\forall u\;(u\in y\leftrightarrow
+\exists v\;(v\in x\land u\in v))$.
+\paragraph{Axiom 5 (Power set).}
+$\forall x\exists y\forall u\;(u\in y\leftrightarrow u\subseteq x)$.
+All memberless objects are included in each ambient power set.
+\paragraph{Axiom 6 (Infinity).}
+There is a set containing $z$ and closed under successors:
+\[
+\exists a\;(z\in a\land
+\forall x\;(x\in a\to\exists y\;(y\in a\land
+\forall u\;(u\in y\leftrightarrow(u\in x\lor u=x))))).
+\]
+\paragraph{Axiom 7 (Foundation).}
+\[
+\forall x\;(\NE(x)\to\exists y\;(y\in x\land
+\neg\exists u\;(u\in x\land u\in y))).
+\]
+Every nonempty set has a membership-minimal element.
+\paragraph{Axiom 8 (Separation scheme).}
+For every pure membership/equality formula $\varphi(u,\vec p)$,
+\[
+\forall\vec p\;\forall a\;\exists b\;\forall u\;
+(u\in b\leftrightarrow(u\in a\land\varphi(u,\vec p))).
+\]
+\paragraph{Axiom 9 (Replacement scheme).}
+For every pure membership/equality formula $\psi(u,v,\vec p)$,
+\[
+\begin{split}
+\forall\vec p\;\forall a\;[&
+\forall u\;(u\in a\to\exists!v\;\psi(u,v,\vec p))\\
+&\to\exists b\;\forall v\;(v\in b\leftrightarrow
+\exists u\;(u\in a\land\psi(u,v,\vec p)))].
+\end{split}
+\]
+Neither scheme contains $F$ or any added constants. Universal
+parameters can nevertheless be instantiated by arbitrary objects.
+
+\paragraph{Axiom 10 (Tier urelements).}
+For each external integer $i$, the following three sentences hold:
+\[
+\forall u\;(u\notin e_i),\qquad e_i\in P_i,\qquad e_i\ne z.
+\]
+For each pair of distinct external integers $i,j$, $e_i\ne e_j$.
+No exhaustion of the ambient memberless objects is imposed.
+
+\paragraph{Axiom 11 (Full positive power step).}
+For each external integer $i$,
+\[
+\forall x\;(x\in P_{i+1}\leftrightarrow
+((\NE(x)\land x\subseteq P_i)\lor x=e_{i+1})).
+\]
+The next tier contains all nonempty subsets of the preceding
+tier and precisely one memberless representative.
+\paragraph{Axiom 12 (Genuine empty set outside the tiers).}
+For each external integer $i$, $z\notin P_i$.
+\paragraph{Axiom 13 (Transitive membership exclusion).}
+For each external integer $i$,
+\[
+\forall x\forall y\;((x\in P_i\land y\in\TC(x))\to y\notin P_i).
+\]
+\paragraph{Axiom 14 (Global bijectivity).}
+$\forall y\exists!x\;(F(x)=y)$.
+\paragraph{Axiom 15 (Shift of tiers).}
+For each external integer $i$,
+\[
+F(P_i)=P_{i+1},\qquad
+\forall x\;(x\in P_i\leftrightarrow F(x)\in P_{i+1}).
+\]
+Thus $F$ restricts to a bijection between each pair of successive
+tiers.
+\paragraph{Axiom 16 (Coherence restricted to the tiers).}
+For each external integer $i$,
+\[
+\forall x\;(x\in P_i\to\forall y\;
+(y\in F(x)\leftrightarrow\exists u\;(u\in x\land F(u)=y))).
+\]
+In particular $F(e_i)=e_{i+1}$. There is no global coherence axiom.
+
+\medskip
+Write $\Hc$ for the first-order theory of Axioms 1--16.
+In a model $M$ write $H=\bigcup_{i\in\mathbb Z}P_i^M$ for
+the \emph{external} union of the extensions of the tiers. The
+additional intended restriction on the models is:
+
+\paragraph{External support condition.}
+For every object $x$ of the model, if $x$ belongs to none of the
+named tiers, then $F(x)=x$.
+This is an external semantic condition, not a finitary
+first-order sentence. Indeed, an exact support condition cannot
+be enforced by any consistent first-order theory having these
+infinitely many nonempty pairwise disjoint tiers and moving every
+tier element: add a constant $c$ with $F(c)\ne c$ and
+$c\notin P_i$ for each $i$. Every finite subset is satisfiable by
+choosing an element of an unmentioned tier. Compactness then
+produces a model of that theory failing the support condition.
+The construction below nevertheless realizes the condition exactly.
+
+\begin{lemma}
+Distinct tiers are disjoint, and $F$ is a membership automorphism
+of the external structure $(H,\in\!\upharpoonright H)$.
+\end{lemma}
+\begin{proof}
+If $x$ belonged to $P_i$ and $P_j$ for $i<j$, applying singleton
+formation $j-i$ times gives an object $y\in P_j$ with
+$x\in\TC(y)$, contrary to Axiom 13. The number of singleton
+formations here is an external finite integer. By Axiom 15,
+$F$ restricts to a bijection of $H$ onto itself. Axiom 16
+and injectivity give $x\in y\leftrightarrow F(x)\in F(y)$
+for $x,y\in H$. No such assertion is made for objects elsewhere.
+\end{proof}
+
+\section{A direct construction from Boffa--ZF}
+Precisely, $\BZF$ is ordinary ZF in the pure membership/equality
+language, expanded by a total unary function $j$, with
+bijectivity and $x\in y\leftrightarrow j(x)\in j(y)$, and the
+axiom that some Scott cardinal $\kappa$ satisfies
+$j(\kappa)=2^\kappa$. A Scott cardinal is the set of all
+representatives of an equinumerosity class having its least
+possible rank; $2^\kappa$ is the Scott cardinal of the power
+set of a representative. These notions are definable in ZF.
+Separation and Replacement exclude $j$.
+
+By completeness take a set-sized model $M$ of this theory.
+Fix internally a representative $a\in\kappa$ of the witnessing
+Scott cardinal. Since $j(a)\in j(\kappa)$, the source model has
+a set-coded bijection
+\[
+j(a)\simeq\Pcal(a).
+\tag{1}
+\]
+Here and throughout the construction, powers, ranks and
+set-coded maps in the source are calculated internally to
+$M$; they are not external powers of extensions. No Choice is
+needed.
+
+\subsection{An auxiliary universe with atoms}
+Write $\langle u,v\rangle$ for the ordinary source Kuratowski
+ordered pair. Set
+\[
+U=(\{0\}\times a)\cup(\{1\}\times\omega^M),\qquad
+A=\{\langle0,u\rangle:u\in U\}.
+\]
+These are internal source sets. The symbols $0,1,\omega^M$
+refer to source von Neumann naturals; $j$ fixes $0$ and $1$.
+Define an internal cumulative hierarchy over the atom codes
+using ordinary source transfinite recursion:
+\[
+\begin{aligned}
+W_0&=A,\\
+W_{\alpha+1}&=A\cup\{\langle1,X\rangle:X\subseteq W_\alpha\},\\
+W_\lambda&=\bigcup_{\alpha<\lambda}W_\alpha
+\quad(\lambda\ne0\text{ a limit ordinal}).
+\end{aligned}
+\]
+It is increasing, by ordinal induction in the source.
+The definable class $D=\bigcup_{\alpha\in\mathrm{Ord}^M}W_\alpha$
+gives an external set of objects because $M$ is set-sized.
+For $u,v\in D$ interpret membership $R$ by
+\[
+u\ R\ v\quad\iff\quad
+v=\langle1,X\rangle\ \text{for some source set }X\ni u.
+\]
+In particular atom codes have no $R$-members, and the genuine
+empty object is $z=\langle1,\varnothing\rangle$.
+Every internal source set $X$ of valid objects has an enclosing
+code $\langle1,X\rangle\in D$: source Replacement collects
+the least stages of its elements, and a supremum of their
+successors bounds them. This elementary fact will be used
+repeatedly.
+
+We verify the ambient axioms. Nonempty extensions have unique
+set codes. The empty object and pairing are obtained by coding
+the corresponding source extensions. For union, take in the
+source the union of the extensions of the members (using the
+empty extension for atom codes). For the ambient power of an
+object of extension $X$, use the set of codes of all source
+subsets of $X$, together with $A$; its extension contains all
+and only $R$-subsets. All these codes are valid by the enclosing
+property. Pure Infinity is obtained by recursively coding the
+source natural ordinals, starting at $z$ and taking the coded
+successor, and collecting their codes. Foundation follows by
+choosing a member of least source rank: whenever $uRv$,
+the source rank of $u$ is strictly less than that of the
+ordered-pair code $v$. For a pure formula, quantifiers relativize
+to the definable class $D$, with $R$ replaced by its pure
+source definition. Source Separation therefore gives the
+required subextensions, and source Replacement gives the
+functional images; the enclosing property provides their
+codes. This verifies every instance of Axioms 1--9 for $(D,R)$,
+whether or not $M$ is externally well-founded. No formula using
+$j$ is needed for these ambient constructions.
+
+\subsection{Positive powers and coherent local shifts}
+For the following auxiliary sequence, $n$ ranges over external
+nonnegative integers. Let
+\[
+\begin{aligned}
+B_0&=\{\langle0,\langle0,x\rangle\rangle:x\in a\},\\
+d_n&=\langle0,\langle1,n\rangle\rangle\quad(n\ge1),\\
+B_{n+1}&=\{\langle1,X\rangle:\varnothing\ne X\subseteq B_n\}
+\cup\{d_{n+1}\},\\
+Q_n&=\langle1,B_n\rangle .
+\end{aligned}
+\]
+Each $B_n$ is an internal source set of valid objects. Its
+coded representative $Q_n$ has extension $B_n$. The auxiliary
+base $B_0$ consists of atom codes; it is not a named tier of
+the eventual model. The source set $a$ is nonempty, since if
+it were empty (1) would equate an empty set with its singleton
+power. Every subsequent tier is nonempty. Positive tiers have
+exactly one memberless object, and $z$ lies in no auxiliary tier.
+
+Distinct $B_n$ are disjoint: different marker codes are distinct
+and are disjoint from $B_0$; a common nonempty object at two
+positive stages would have a member in both preceding stages.
+Iterating this argument finitely reaches a base/positive-stage
+comparison or distinct markers, which are impossible. Every
+member of an object in $B_n$, for $n>0$, belongs to $B_{n-1}$,
+and base atom codes have no members. Consequently the code of
+$\bigcup_{k<n}B_k$ is a transitive container of all members of
+objects in $B_n$ and avoids $B_n$. For $n=0$ the empty set is
+such a container. Hence Axiom 13 holds at every auxiliary tier.
+
+There is a source internal bijection $h_0:j(B_0)\to B_1$:
+$B_0$ is in internal bijection with $a$, $B_1$ is in internal
+bijection with $\Pcal(a)$ (using its unique marker for the
+empty subset), and (1) applies. The automorphism carries any
+pure set-coded bijection to a bijection between the images of
+its domain and range. For each external $n\ge0$, inductively
+construct an internal bijection
+\[
+h_n:j(B_n)\longrightarrow B_{n+1}.
+\]
+Given $h_n$, define $h_{n+1}$ by
+\[
+\begin{aligned}
+h_{n+1}(j(d_{n+1}))&=d_{n+2},\\
+h_{n+1}(\langle1,X\rangle)&=\langle1,h_n[X]\rangle
+\quad(\varnothing\ne X\subseteq j(B_n)).
+\end{aligned}
+\]
+The domain is exactly $j(B_{n+1})$ by the pure defining formula
+of $B_{n+1}$ and preservation of the tags by $j$. The subsets
+are internal, and the map is internal by pure Replacement
+with $h_n$, not by Replacement involving $j$. The inverse is
+given by $h_n^{-1}$ on nonempty subsets and by the inverse marker
+assignment. Thus this is a bijection.
+
+Set $f_n(x)=h_n(j(x))$ for $x$ in $B_n$ externally. Each $f_n$
+is a bijection onto $B_{n+1}$. If $x\in B_{n+1}$ is a marker,
+both $x$ and $f_{n+1}(x)$ have empty extension. Otherwise
+$x=\langle1,X\rangle$ and $j(x)=\langle1,j(X)\rangle$, so
+\[
+\{y:yR f_{n+1}(x)\}=\{f_n(u):uRx\}.
+\tag{2}
+\]
+In particular $Q_n\in B_{n+1}$ and
+$f_{n+1}(Q_n)=Q_{n+1}$. This is the required coherence at every
+positive stage. No coherence at auxiliary stage zero is
+claimed or needed.
+
+\subsection{Compactness and exact external support}
+\begin{theorem}
+If $\Con(\BZF)$, then $\Hc$ has a model satisfying the external
+support condition. In particular $\Con(\Hc)$.
+\end{theorem}
+\begin{proof}
+Consider a finite set $\Gamma$ of sentences of $\Hc$. Only
+finitely many integer subscripts appear in $\Gamma$. Choose
+an integer translation moving all of these indices into the
+strictly positive auxiliary stages. Choose a finite interval
+$[l,r]$ of positive stages, wide enough to contain all translated
+indices, their successors, and two further stages if needed.
+Interpret $P_i$ as $Q_{i+c}$ and $e_i$ as $d_{i+c}$ for the
+indices in $\Gamma$, where $c$ is the translation. Unmentioned
+constants may have arbitrary values.
+
+Make a permutation of the whole auxiliary domain by using
+$f_n$ between $B_n$ and $B_{n+1}$ for $l\le n<r$, the inverse
+of the composite $f_{r-1}\circ\cdots\circ f_l$ from $B_r$ to
+$B_l$, and the identity off the finite external union of these
+tiers. The interval can be chosen so that neither the closing
+edge nor the lower edge affects any shift or coherence in
+$\Gamma$: for a coherence clause at stage $k$ include both
+$k$ and $k-1$ strictly before $r$, and for the tier constant
+shift at $k$ include $k+1$ strictly before $r$. Equations (2)
+and the verified auxiliary axioms then give a model of
+$\Gamma$, including global bijectivity if required.
+
+Compactness yields a model of all Axioms 1--16. In that model
+let $H$ be the external union of the tier extensions. By the
+first lemma, $F$ is a bijection on $H$. Replace $F$ by this
+restriction on $H$ and by the identity on its complement.
+This is a global bijection. All pure axioms are unchanged.
+Every remaining occurrence of $F$ is controlled by a tier:
+$P_i\in P_{i+1}$, and every member of a tier object in $P_i$
+belongs to $P_{i-1}$. Thus the shifts and coherence are
+unchanged as well. The modified model satisfies the external
+support condition exactly. No internal sequence of the tiers
+has been assumed.
+\end{proof}
+
+\section{Why extra external urelements are necessary}
+The next result explains why the exact exhaustion condition
+from the internally indexed ascending version cannot be
+retained in the external integer version.
+
+\begin{theorem}
+In every model of Axioms 1--13 there are externally infinitely
+many memberless objects different from $z$ and from every named
+$e_i$. All of them lie outside the hierarchy.
+\end{theorem}
+\begin{proof}
+Use the least inductive set based at $z$ as the internal
+natural numbers. Its existence follows by separation from an
+inductive set; uniqueness of nonempty successors gives ordinary
+induction and finite-sequence recursion over it. Empty-valued
+constructions can choose $z$ to ensure uniqueness.
+
+First, these internal natural numbers cannot be externally
+standard. Indeed, $P_{i-1}=\bigcup P_i$ by Axiom 11: the
+inclusion into $P_{i-1}$ is immediate, and for any element
+of $P_{i-1}$ its singleton belongs to $P_i$. Each such union
+is nonempty and unique. Iterate union from $P_0$ over the
+internal natural numbers (choose $z$ at empty outputs).
+Replacement collects the values in an internal set $S$.
+For every external nonnegative integer $n$, the value at $n$
+is $P_{-n}$, and $P_{-n-1}\in P_{-n}$ because a nonempty
+tier is a subset of itself. If the naturals were standard,
+every member of $S$ would thus have a member in $S$, contrary
+to Foundation.
+
+For an internal positive integer $m$, consider the pure
+property that some memberless object $u\ne z$ has minimum
+membership-path length $m$ from $P_0$. A path of length $m$
+is an internal function on the first $m+1$ natural numbers
+whose first value is $P_0$, whose last value is $u$, and whose
+successive values are related by descending membership.
+Minimality means that there is no shorter such path to the
+same $u$. The property is first-order, using ordinary
+set-coded finite functions. Separate the set $L$ of all
+these positive integers from the internal natural numbers.
+
+For every external $n\ge0$, the object $e_{-n}$ has minimum
+path length exactly $n+1$: the path follows
+$P_0,P_{-1},\ldots,P_{-n},e_{-n}$. Any shorter path would
+end in a different tier, since at each membership step
+from an object in $P_i$ the member must belong to $P_{i-1}$,
+and $P_0\in P_1$. Disjointness excludes such an endpoint.
+All shorter lengths here are standard because $n+1$ is.
+It follows that $L$ contains every externally standard
+positive natural.
+
+Since the internal naturals are nonstandard, $L$ contains
+a nonstandard natural as well: otherwise $L$ would consist
+exactly of the standard positive naturals, and $L\cup\{z\}$
+would be an internal inductive set omitting some natural,
+contradicting least inductivity. Take a memberless $u\ne z$
+with such a nonstandard minimum distance. It is not any
+$e_i$ with $i\le0$, by the standard distance just proved.
+It is not any $e_i$ with $i>0$ either. An internal membership
+path from $P_0$ implies $u\in\TC(P_0)$, by internal induction
+along the path for each transitive container of the members
+of $P_0$. Now $P_0\in P_1$; applying singleton formation
+$i-1$ times gives an object of $P_i$ having $u$ as a strict
+descendant. If $u=e_i\in P_i$, Axiom 13 is violated.
+There are in fact externally infinitely many such objects.
+For any finite list of already obtained nonstandard minimum
+distances, separate them out of $L$. The resulting internal
+set still contains every standard positive natural, so the
+same argument yields another nonstandard distance. Different
+minimum distances require different endpoint objects.
+Every memberless object in a tier is its named marker, by
+Axiom 11; thus these additional objects lie outside every tier.
+\end{proof}
+
+\section{Interpretation of full NF}
+Fix the tier $P_0$ as the interpreted domain, and define
+$x\,E\,y$ to mean $x\in F(y)$ there. Equal $E$-extensions
+give equal extensions of $F(y)$ and $F(y')$ since all their
+members lie in $P_0$. Nonempty extensionality, or uniqueness
+of the memberless representative in $P_1$ in the empty case,
+gives equality; injectivity of $F$ then yields $y=y'$.
+
+For any stratified formula choose a type assignment (integer
+labels agreeing on equalities and increasing by one across
+membership) translated so the comprehension variable has
+type zero. Send each variable of type $i$ to tier $P_i$ by
+the external $i$th iterate of $F$ or its inverse. Under these
+bijections equality and interpreted membership become ordinary
+equality and adjacent membership, by coherence; a membership
+atom at types $i,i+1$ becomes $F^i(x)\in F^{i+1}(y)$.
+Quantifiers become relativized to their respective tiers.
+The translated formula is pure membership with finitely many
+tier and translated-object parameters. By pure Separation its
+extension inside $P_0$ exists. If nonempty this set belongs
+to $P_1$; if empty choose $e_1$. Its inverse image under $F$
+in $P_0$ realizes the comprehension set. Thus every stratified
+comprehension instance holds, including the empty extension.
+This interpretation highlights stratification as predication
+in a coherent hierarchy, without imposing global membership
+symmetry.
+
+\paragraph{Declaration.}
+The construction and its exposition were developed with AI
+assistance. This note provides a mathematical proof only,
+not a Lean verification. It distinguishes the finitary core
+from the external support restriction and does not assert
+consistency of the stronger exhausted-urelement version.
+\end{document}
