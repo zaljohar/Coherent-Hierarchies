@@ -1,0 +1,6 @@
+/tmp/tmp.2FNUC938v1.lean:6:2: error: Type mismatch
+  Data.coherent_ordinal_finite D i x h
+has type
+  Finite { u // D.E i u x }
+but is expected to have type
+  Infinite { u // D.E i u x }

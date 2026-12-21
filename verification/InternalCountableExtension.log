@@ -1,0 +1,6 @@
+'StrictHomogeneity.InternalModelTheory.realize_type_countable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.InternalModelTheory.extend_tuple_countable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,13 @@
+StrictHomogeneity/InternalInterpretation.lean:80:18: warning: This simp argument is unused:
+  Term.realize
+
+Hint: Omit it from the simp argument list.
+  simp [̵r̵v̵,̵c̵,̵r̵a̵w̵C̵,̵T̵e̵r̵m̵.̵r̵e̵a̵l̵i̵z̵e̵]̵[̲r̲v̲,̲ ̲c̲,̲ ̲r̲a̲w̲C̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'StrictHomogeneity.RealEmpty.InternalExact.exact_interprets_NF' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.RealEmpty.InternalExact.internal_exact_to_NF' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

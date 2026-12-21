@@ -1,0 +1,7 @@
+PASS StrictHomogeneity.RealEmpty.IntegerHierarchy.auditD1 ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.IntegerHierarchy.auditD2 ['Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.IntegerHierarchy.auditD3 ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.IntegerHierarchy.auditD4 ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.IntegerHierarchy.auditD5 ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.IntegerHierarchy.auditD6 ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.IntegerHierarchy.auditD7 ['Classical.choice', 'Quot.sound', 'propext']

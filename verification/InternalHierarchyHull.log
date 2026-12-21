@@ -1,0 +1,1 @@
+'StrictHomogeneity.InternalModelTheory.hull_pure_elementary' depends on axioms: [propext, Classical.choice, Quot.sound]

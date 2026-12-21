@@ -1,0 +1,2 @@
+'StrictHomogeneity.InternalModelTheory.saturatedBoffa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.InternalModelTheory.seed_in_model' depends on axioms: [propext, Classical.choice, Quot.sound]

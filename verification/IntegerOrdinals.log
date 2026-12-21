@@ -1,0 +1,24 @@
+'StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.no_unbounded_finite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.well_order_finite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.ordCode_equiv_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.canonicalEquiv_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.canonical_iff_code' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.no_set_of_canonical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.coherent_ordinal_finite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.weak_ordinal_not_linear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

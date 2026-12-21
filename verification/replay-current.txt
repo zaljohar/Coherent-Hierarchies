@@ -1,0 +1,1343 @@
+Checking Syntax
+Checking Typing
+Checking Tower
+Checking FirstOrder
+Checking Theory
+Checking Equivalence
+Checking TowerConsistency
+Checking BoffaFinite
+Checking BoffaPermutations
+'StrictHomogeneity.permutationData_satisfiable_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking TypedAmbiguity
+'StrictHomogeneity.TypedFml.ambiguity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.TypedFml.homogeneous_to_ambiguousTower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking BoffaSeed
+'StrictHomogeneity.data_from_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SeparationBridge
+'StrictHomogeneity.fullTheory_to_ambiguousTower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Endpoints
+'StrictHomogeneity.seed_to_full_hierarchy' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking DefinableMaps
+'StrictHomogeneity.DefinableMaps.lift_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking DefinableBijections
+StrictHomogeneity/DefinableBijections.lean:79:50: warning: This simp argument is unused:
+  dif_neg ha
+
+Hint: Omit it from the simp argument list.
+  simp only [hnot, false_or, ha, not_false_eq_true, hb, not_true_eq_false, false_and, and_false,
+  ̲  ̲ ̲ ̲ ̲ ̲ ̲ ̲or_false, exchange, d̵i̵f̵_̵n̵e̵g̵ ̵h̵a̵,̵ ̵dif_pos hb]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+StrictHomogeneity/DefinableBijections.lean:79:62: warning: This simp argument is unused:
+  dif_pos hb
+
+Hint: Omit it from the simp argument list.
+  simp only [hnot, false_or, ha, not_false_eq_true, hb, not_true_eq_false, false_and, and_false,
+  ̲  ̲ ̲ ̲ ̲ ̲ ̲ ̲or_false, exchange, dif_neg h̵a̵,̵ ̵d̵i̵f̵_̵p̵o̵s̵ ̵h̵b̵]̵h̲a̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'StrictHomogeneity.DefinableMaps.definable_seed_to_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Recoding
+Checking CardinalTransport
+'StrictHomogeneity.DefinableMaps.cardinal_shift_to_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ScottBridge
+'StrictHomogeneity.DefinableMaps.scott_shift_to_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking PureReplacement
+'StrictHomogeneity.DefinableMaps.paramReplacement_of_pure' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ZFSource
+'StrictHomogeneity.DefinableMaps.scott_from_pure_ZF' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Main
+Checking CoherentTagged
+'StrictHomogeneity.CoherentTagged.boffa_to_coherent_tagged' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.CoherentTagged.Hierarchy.F_coherent' depends on axioms: [propext, Classical.choice]
+'StrictHomogeneity.CoherentTagged.Hierarchy.tier_extensional' depends on axioms: [propext, Classical.choice]
+Checking TaggedPredication
+StrictHomogeneity/TaggedPredication.lean:241:12: warning: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵F̵u̵n̵c̵t̵i̵o̵n̵.̵c̵o̵m̵p̵_̵d̵e̵f̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'StrictHomogeneity.CoherentTagged.Hierarchy.predication' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.CoherentTagged.Hierarchy.tagged_comprehension' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.CoherentTagged.Hierarchy.tagged_extensionality' depends on axioms: [propext, Classical.choice]
+Checking SingleFEndpoint
+'StrictHomogeneity.CoherentTagged.con_boffa_to_con_singleF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.CoherentTagged.con_boffa_to_singleF_and_NF' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking ExactZF
+'StrictHomogeneity.ExactZF.full_implies_global' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ExactCTIPH
+StrictHomogeneity/ExactCTIPH.lean:76:19: warning: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵F̵u̵n̵c̵t̵i̵o̵n̵.̵c̵o̵m̵p̵_̵d̵e̵f̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+StrictHomogeneity/ExactCTIPH.lean:270:37: warning: This simp argument is unused:
+  IsPowerSet
+
+Hint: Omit it from the simp argument list.
+  simp [̵p̵o̵w̵e̵r̵A̵x̵,̵P̵,̵h̵r̵e̵l̵,̵h̵n̵a̵m̵e̵,̵n̵a̵m̵e̵s̵,̵I̵s̵P̵o̵w̵e̵r̵S̵e̵t̵]̵[̲p̲o̲w̲e̲r̲A̲x̲,̲ ̲P̲,̲ ̲h̲r̲e̲l̲,̲ ̲h̲n̲a̲m̲e̲,̲ ̲n̲a̲m̲e̲s̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+StrictHomogeneity/ExactCTIPH.lean:315:20: warning: unused variable `hne`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'StrictHomogeneity.ExactFO.Target.exact_target_and_NF' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ExactBoffa
+StrictHomogeneity/ExactBoffa.lean:89:145: warning: This simp argument is unused:
+  Fin.snoc_castSucc
+
+Hint: Omit it from the simp argument list.
+  simp only [̵s̵c̵o̵t̵t̵F̵O̵,̵S̵c̵o̵t̵t̵O̵f̵,̵s̵a̵t̵_̵i̵n̵f̵,̵s̵a̵t̵_̵e̵x̵,̵s̵a̵t̵_̵m̵e̵m̵,̵s̵a̵t̵_̵a̵l̵l̵,̵s̵a̵t̵_̵i̵f̵f̵,̵s̵a̵t̵_̵i̵m̵p̵,̵s̵a̵t̵_̵n̵o̵t̵,̵s̵a̵t̵_̵e̵q̵u̵i̵n̵o̵F̵O̵[̲s̲c̲o̲t̲t̲F̲O̲,̲ ̲S̲c̲o̲t̲t̲O̲f̲,̲ ̲s̲a̲t̲_̲i̲n̲f̲,̲ ̲s̲a̲t̲_̲e̲x̲,̲ ̲s̲a̲t̲_̲m̲e̲m̲,̲ ̲s̲a̲t̲_̲a̲l̲l̲,̲ ̲s̲a̲t̲_̲i̲f̲f̲,̲ ̲s̲a̲t̲_̲i̲m̲p̲,̲ ̲s̲a̲t̲_̲n̲o̲t̲,̲
+  ̲ ̲ ̲ ̲ ̲s̲a̲t̲_̲e̲q̲u̲i̲n̲o̲F̲O̲ hp h̵e̵,̵e̵v̵a̵l̵_̵c̵o̵m̵p̵i̵l̵e̵A̵t̵,̵v̵a̵l̵_̵v̵,̵v̵a̵l̵_̵w̵k̵,̵F̵i̵n̵.̵s̵n̵o̵c̵_̵l̵a̵s̵t̵,̵F̵i̵n̵.̵s̵n̵o̵c̵_̵c̵a̵s̵t̵S̵u̵c̵c̵]̵h̲e̲,̲ ̲e̲v̲a̲l̲_̲c̲o̲m̲p̲i̲l̲e̲A̲t̲,̲ ̲v̲a̲l̲_̲v̲,̲ ̲v̲a̲l̲_̲w̲k̲,̲ ̲F̲i̲n̲.̲s̲n̲o̲c̲_̲l̲a̲s̲t̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'StrictHomogeneity.ExactFO.Source.boffaZF_to_CTIPH_and_NF' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WeakBoffa
+'StrictHomogeneity.WeakBoffa.NF_from_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.WeakBoffa.BoffaOver_to_NF' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking NonemptySeed
+Checking NonemptyChain
+Checking NonemptyHierarchy
+Checking NonemptyPredication
+Checking NonemptyBridge
+StrictHomogeneity/NonemptyBridge.lean:17:18: warning: This simp argument is unused:
+  Atom.eval
+
+Hint: Omit it from the simp argument list.
+  simp [̵e̵x̵t̵e̵n̵d̵,̵h̵x̵,̵A̵t̵o̵m̵.̵e̵v̵a̵l̵]̵[̲e̲x̲t̲e̲n̲d̲,̲ ̲h̲x̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+StrictHomogeneity/NonemptyBridge.lean:189:34: warning: unused variable `hp`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'StrictHomogeneity.Untagged.relative_with_deletion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.Untagged.Hierarchy.NF0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking NonemptyEndpoint
+'StrictHomogeneity.Untagged.boffaZF_to_NF0_given_deletion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.Untagged.positivePower_delete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.Untagged.delete_by_subshift' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking InternalOmega
+StrictHomogeneity/InternalOmega.lean:101:41: warning: This simp argument is unused:
+  ← Function.comp_assoc
+
+Hint: Omit it from the simp argument list.
+  simp only [Inductive, A̵t̵o̵m̵.̵e̵v̵a̵l̵_̵r̵e̵n̵a̵m̵e̵,̵←̵ ̵F̵u̵n̵c̵t̵i̵o̵n̵.̵c̵o̵m̵p̵_̵a̵s̵s̵o̵c̵,̵h̵v̵]̵A̲t̲o̲m̲.̲e̲v̲a̲l̲_̲r̲e̲n̲a̲m̲e̲,̲ ̲h̲v̲]̲
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+StrictHomogeneity/InternalOmega.lean:133:53: warning: unused variable `a`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Checking InternalCardinals
+StrictHomogeneity/InternalCardinals.lean:184:8: warning: unused variable `g`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Checking InternalFinite
+StrictHomogeneity/InternalFinite.lean:100:57: warning: This simp argument is unused:
+  hx
+
+Hint: Omit it from the simp argument list.
+  simp [̵f̵,̵h̵'̵,̵h̵x̵]̵[̲f̲,̲ ̲h̲'̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Checking InternalPowers
+StrictHomogeneity/InternalPowers.lean:11:0: warning: automatically included section variable(s) unused in theorem `StrictHomogeneity.Untagged.ZFKit.def_codedBij`:
+  [Nonempty M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+StrictHomogeneity/InternalPowers.lean:49:8: warning: unused variable `g`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+StrictHomogeneity/InternalPowers.lean:51:0: warning: automatically included section variable(s) unused in theorem `StrictHomogeneity.Untagged.ZFKit.def_power`:
+  K
+  [Nonempty M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit K [Nonempty M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+StrictHomogeneity/InternalPowers.lean:65:42: warning: unused variable `hp`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Checking FinitePowerColor
+StrictHomogeneity/FinitePowerColor.lean:23:0: warning: automatically included section variable(s) unused in theorem `StrictHomogeneity.Untagged.ZFKit.NatDomain.edge_strict`:
+  [Nonempty M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+StrictHomogeneity/FinitePowerColor.lean:32:0: warning: automatically included section variable(s) unused in theorem `StrictHomogeneity.Untagged.ZFKit.NatDomain.edge_unique`:
+  [Nonempty M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+StrictHomogeneity/FinitePowerColor.lean:90:0: warning: automatically included section variable(s) unused in theorem `StrictHomogeneity.Untagged.ZFKit.NatDomain.coloring_exists`:
+  [Nonempty M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+StrictHomogeneity/FinitePowerColor.lean:124:0: warning: automatically included section variable(s) unused in theorem `StrictHomogeneity.Untagged.ZFKit.NatDomain.coloring_agrees`:
+  [Nonempty M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+StrictHomogeneity/FinitePowerColor.lean:148:0: warning: automatically included section variable(s) unused in theorem `StrictHomogeneity.Untagged.ZFKit.NatDomain.color_in_prefix`:
+  [Nonempty M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+StrictHomogeneity/FinitePowerColor.lean:157:0: warning: automatically included section variable(s) unused in theorem `StrictHomogeneity.Untagged.ZFKit.NatDomain.color_flips`:
+  [Nonempty M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Checking FiniteBoffa
+StrictHomogeneity/FiniteBoffa.lean:12:0: warning: automatically included section variable(s) unused in theorem `StrictHomogeneity.Untagged.ZFKit.auto_inv`:
+  [Nonempty M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+StrictHomogeneity/FiniteBoffa.lean:16:0: warning: automatically included section variable(s) unused in theorem `StrictHomogeneity.Untagged.ZFKit.auto_zero`:
+  [Nonempty M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+StrictHomogeneity/FiniteBoffa.lean:23:0: warning: automatically included section variable(s) unused in theorem `StrictHomogeneity.Untagged.ZFKit.auto_succ`:
+  [Nonempty M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+StrictHomogeneity/FiniteBoffa.lean:107:0: warning: automatically included section variable(s) unused in theorem `StrictHomogeneity.Untagged.ZFKit.NatDomain.auto_mem`:
+  [Nonempty M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+StrictHomogeneity/FiniteBoffa.lean:116:0: warning: automatically included section variable(s) unused in theorem `StrictHomogeneity.Untagged.ZFKit.NatDomain.boffa_not_finite`:
+  [Nonempty M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Checking InternalFibers
+StrictHomogeneity/InternalFibers.lean:36:0: warning: automatically included section variable(s) unused in theorem `StrictHomogeneity.Untagged.ZFKit.NatDomain.inj_into_infinite`:
+  [Nonempty M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+StrictHomogeneity/InternalFibers.lean:54:0: warning: automatically included section variable(s) unused in theorem `StrictHomogeneity.Untagged.ZFKit.NatDomain.equino_nat_unique`:
+  [Nonempty M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+StrictHomogeneity/InternalFibers.lean:79:0: warning: automatically included section variable(s) unused in theorem `StrictHomogeneity.Untagged.ZFKit.fiber_unique`:
+  [Nonempty M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+StrictHomogeneity/InternalFibers.lean:93:0: warning: automatically included section variable(s) unused in theorem `StrictHomogeneity.Untagged.ZFKit.NatDomain.fiber_has_member`:
+  [Nonempty M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+StrictHomogeneity/InternalFibers.lean:98:0: warning: automatically included section variable(s) unused in theorem `StrictHomogeneity.Untagged.ZFKit.NatDomain.fiber_ne_zero`:
+  [Nonempty M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+StrictHomogeneity/InternalFibers.lean:103:0: warning: automatically included section variable(s) unused in theorem `StrictHomogeneity.Untagged.ZFKit.NatDomain.fiber_injective`:
+  [Nonempty M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+StrictHomogeneity/InternalFibers.lean:113:0: warning: automatically included section variable(s) unused in theorem `StrictHomogeneity.Untagged.ZFKit.NatDomain.fiber_subshift`:
+  [Nonempty M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Checking MarkedAscending
+Checking MarkedConstruction
+StrictHomogeneity/MarkedConstruction.lean:10:0: warning: automatically included section variable(s) unused in theorem `StrictHomogeneity.Marked.img_mem`:
+  [Nonempty M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+StrictHomogeneity/MarkedConstruction.lean:29:0: warning: automatically included section variable(s) unused in theorem `StrictHomogeneity.Marked.sing_ne_zero`:
+  [Nonempty M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+StrictHomogeneity/MarkedConstruction.lean:39:0: warning: automatically included section variable(s) unused in theorem `StrictHomogeneity.Marked.def_sing`:
+  [Nonempty M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+StrictHomogeneity/MarkedConstruction.lean:40:0: warning: automatically included section variable(s) unused in theorem `StrictHomogeneity.Marked.def_tag`:
+  [Nonempty M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+StrictHomogeneity/MarkedConstruction.lean:51:0: warning: automatically included section variable(s) unused in theorem `StrictHomogeneity.Marked.num_ne_zero`:
+  [Nonempty M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+StrictHomogeneity/MarkedConstruction.lean:52:0: warning: automatically included section variable(s) unused in theorem `StrictHomogeneity.Marked.num_pos`:
+  [Nonempty M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+StrictHomogeneity/MarkedConstruction.lean:74:0: warning: automatically included section variable(s) unused in theorem `StrictHomogeneity.Marked.marker_pos`:
+  [Nonempty M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+StrictHomogeneity/MarkedConstruction.lean:95:0: warning: automatically included section variable(s) unused in theorem `StrictHomogeneity.Marked.full_spec`:
+  [Nonempty M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+StrictHomogeneity/MarkedConstruction.lean:98:0: warning: automatically included section variable(s) unused in theorem `StrictHomogeneity.Marked.def_swap`:
+  [Nonempty M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+StrictHomogeneity/MarkedConstruction.lean:151:23: warning: unused variable `a`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+StrictHomogeneity/MarkedConstruction.lean:231:23: warning: unused variable `x`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+StrictHomogeneity/MarkedConstruction.lean:231:25: warning: unused variable `y`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+StrictHomogeneity/MarkedConstruction.lean:232:31: warning: unused variable `x`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+StrictHomogeneity/MarkedConstruction.lean:232:33: warning: unused variable `y`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+StrictHomogeneity/MarkedConstruction.lean:234:27: warning: unused variable `a`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Checking MarkedExact
+Checking MarkedInterpretation
+'StrictHomogeneity.Marked.Exact.boffa_to_marked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.Marked.Exact.interpret_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.Marked.Exact.boffa_to_marked_and_NF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.Marked.Exact.interpreted_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking MarkedRank
+'StrictHomogeneity.Marked.Rank.final' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking EmptyRecoding
+StrictHomogeneity/EmptyRecoding.lean:55:27: warning: unused variable `x`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+StrictHomogeneity/EmptyRecoding.lean:278:58: warning: unused variable `hn`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+StrictHomogeneity/EmptyRecoding.lean:278:63: warning: unused variable `hm`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Checking EmptyHierarchy
+StrictHomogeneity/EmptyHierarchy.lean:28:0: warning: automatically included section variable(s) unused in theorem `StrictHomogeneity.RealEmpty.fixed_pair_inj`:
+  [Nonempty M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+StrictHomogeneity/EmptyHierarchy.lean:154:29: warning: unused variable `x`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+StrictHomogeneity/EmptyHierarchy.lean:154:31: warning: unused variable `y`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+StrictHomogeneity/EmptyHierarchy.lean:156:25: warning: unused variable `x`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+StrictHomogeneity/EmptyHierarchy.lean:156:27: warning: unused variable `y`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Checking EmptyExact
+StrictHomogeneity/EmptyExact.lean:232:0: warning: automatically included section variable(s) unused in theorem `StrictHomogeneity.RealEmpty.Exact.shift_tier`:
+  [Nonempty M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+StrictHomogeneity/EmptyExact.lean:253:0: warning: automatically included section variable(s) unused in theorem `StrictHomogeneity.RealEmpty.Exact.shift_empty`:
+  [Nonempty M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'StrictHomogeneity.RealEmpty.Exact.boffa_to_hierarchy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.Exact.interpret_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.Exact.final' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.Exact.shift_tier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.Exact.interpreted_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.Exact.shift_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking InternalUniformity
+StrictHomogeneity/InternalUniformity.lean:16:0: warning: automatically included section variable(s) unused in theorem `StrictHomogeneity.Untagged.ZFKit.def_altOK`:
+  [Nonempty M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'StrictHomogeneity.Untagged.ZFKit.NatDomain.uniform_of_twisted_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking InternalRecursion
+StrictHomogeneity/InternalRecursion.lean:17:0: warning: automatically included section variable(s) unused in theorem `StrictHomogeneity.Untagged.ZFKit.def_history`:
+  [Nonempty M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+StrictHomogeneity/InternalRecursion.lean:39:0: warning: automatically included section variable(s) unused in theorem `StrictHomogeneity.Untagged.ZFKit.edge_adj`:
+  [Nonempty M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+StrictHomogeneity/InternalRecursion.lean:181:0: warning: automatically included section variable(s) unused in theorem `StrictHomogeneity.Untagged.ZFKit.NatDomain.recValue_zero`:
+  [Nonempty M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'StrictHomogeneity.Untagged.ZFKit.NatDomain.recValue_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.Untagged.ZFKit.NatDomain.recValue_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking InternalTowerAmbiguity
+StrictHomogeneity/InternalTowerAmbiguity.lean:12:0: warning: automatically included section variable(s) unused in theorem `StrictHomogeneity.Untagged.ZFKit.powerStep_unique`:
+  [Nonempty M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'StrictHomogeneity.Untagged.ZFKit.NatDomain.powAt_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.Untagged.ZFKit.NatDomain.powAt_equino' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.Untagged.ZFKit.NatDomain.powAt_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking AllInternalAmbiguity
+StrictHomogeneity/AllInternalAmbiguity.lean:11:0: warning: automatically included section variable(s) unused in theorem `StrictHomogeneity.ZFKitAux.auto_pair`:
+  [Nonempty M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+StrictHomogeneity/AllInternalAmbiguity.lean:112:36: warning: This simp argument is unused:
+  Fin.snoc_last (α := fun _ => ℕ) k ρ
+
+Hint: Omit it from the simp argument list.
+  simp only [Fin.snoc_last,̵ ̵F̵i̵n̵.̵s̵n̵o̵c̵_̵l̵a̵s̵t̵ ̵(̵α̵ ̵:̵=̵ ̵f̵u̵n̵ ̵_̵ ̵=̵>̵ ̵ℕ̵)̵ ̵k̵ ̵ρ̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+StrictHomogeneity/AllInternalAmbiguity.lean:123:36: warning: This simp argument is unused:
+  Fin.snoc_last (α := fun _ => ℕ) k ρ
+
+Hint: Omit it from the simp argument list.
+  simp only [Fin.snoc_last,̵ ̵F̵i̵n̵.̵s̵n̵o̵c̵_̵l̵a̵s̵t̵ ̵(̵α̵ ̵:̵=̵ ̵f̵u̵n̵ ̵_̵ ̵=̵>̵ ̵ℕ̵)̵ ̵k̵ ̵ρ̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+StrictHomogeneity/AllInternalAmbiguity.lean:166:0: warning: automatically included section variable(s) unused in theorem `StrictHomogeneity.TypedFml.sentenceAt_auto`:
+  [Nonempty M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'StrictHomogeneity.Untagged.ZFKit.NatDomain.all_internal_ambiguity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking InternalEmptyTiers
+StrictHomogeneity/InternalEmptyTiers.lean:265:25: warning: This simp argument is unused:
+  dif_pos hi
+
+Hint: Omit it from the simp argument list.
+  s̵i̵m̵p̵ ̵o̵n̵l̵y̵ ̵[̵p̵G̵r̵a̵p̵h̵M̵a̵p̵,̵d̵i̵f̵_̵p̵o̵s̵ ̵h̵i̵,̵h̵i̵,̵n̵o̵t̵_̵t̵r̵u̵e̵_̵e̵q̵_̵f̵a̵l̵s̵e̵,̵f̵a̵l̵s̵e̵_̵a̵n̵d̵,̵o̵r̵_̵f̵a̵l̵s̵e̵,̵t̵r̵u̵e̵_̵a̵n̵d̵]̵s̲i̲m̲p̲ ̲o̲n̲l̲y̲ ̲[̲p̲G̲r̲a̲p̲h̲M̲a̲p̲,̲ ̲h̲i̲,̲ ̲n̲o̲t̲_̲t̲r̲u̲e̲_̲e̲q̲_̲f̲a̲l̲s̲e̲,̲ ̲f̲a̲l̲s̲e̲_̲a̲n̲d̲,̲ ̲o̲r̲_̲f̲a̲l̲s̲e̲,̲ ̲t̲r̲u̲e̲_̲a̲n̲d̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'StrictHomogeneity.RealEmpty.internal_tier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.internal_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.internal_equino' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.internal_p_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.internal_e_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking InternalBoffaEndpoint
+'StrictHomogeneity.RealEmpty.internal_boffa_ambiguity' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking InternalShiftGlue
+'StrictHomogeneity.RealEmpty.allF_coherence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.allF_tier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.allF_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.allF_interprets_NF' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking InternalTypeRealization
+StrictHomogeneity/InternalTypeRealization.lean:22:4: warning: 'change ψ.Realize (d ∘ v) ↔ ψ.Realize v' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'StrictHomogeneity.InternalModelTheory.realize_type' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking InternalSortedTypes
+StrictHomogeneity/InternalSortedTypes.lean:70:38: warning: This simp argument is unused:
+  Term.realize
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵T̵e̵r̵m̵.̵r̵e̵a̵l̵i̵z̵e̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'StrictHomogeneity.InternalModelTheory.SFml.extend_tuple' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking InternalComponentAmbiguity
+'StrictHomogeneity.InternalModelTheory.SFml.component_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.InternalModelTheory.SourceComponents.source_component_ambiguity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.InternalModelTheory.SourceComponents.full_component_ambiguity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking InternalElementaryChain
+'StrictHomogeneity.InternalModelTheory.limitElementary' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking InternalCountableExtension
+'StrictHomogeneity.InternalModelTheory.realize_type_countable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.InternalModelTheory.extend_tuple_countable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking InternalPartialUnion
+'StrictHomogeneity.RealEmpty.union_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.shiftOfCoveredChain' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking InternalComponentFirstStep
+'StrictHomogeneity.InternalModelTheory.first_component_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking InternalRecodedWindows
+StrictHomogeneity/InternalRecodedWindows.lean:71:0: warning: automatically included section variable(s) unused in theorem `StrictHomogeneity.RealEmpty.sat_iso_rel`:
+  [Nonempty M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'StrictHomogeneity.RealEmpty.windowRec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.sat_iso_rel' depends on axioms: [propext, Quot.sound]
+'StrictHomogeneity.RealEmpty.windowRec_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.recoded_window_ambiguity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.full_recoded_component_ambiguity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking InternalCoveringChain
+'StrictHomogeneity.InternalModelTheory.CoveringProblem.chain_covers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking InternalRecodedTransport
+'StrictHomogeneity.InternalModelTheory.recoded_elementary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.InternalModelTheory.SFml.recoded_typed_transport' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.InternalModelTheory.recoding_definable' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking InternalRecodedMove
+'StrictHomogeneity.InternalModelTheory.SFml.extend_recoded_tuple' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking InternalIndexTransport
+'StrictHomogeneity.InternalModelTheory.graphTotal_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.InternalModelTheory.graphValue_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.InternalModelTheory.recoded_graphs_definable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking InternalSaturation
+'StrictHomogeneity.InternalModelTheory.ultrapower_countablySaturated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking InternalFormulaCountable
+'StrictHomogeneity.InternalModelTheory.SFml.sfml_countable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.InternalModelTheory.component_countable' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking InternalSaturatedMove
+'StrictHomogeneity.InternalModelTheory.SFml.saturated_recoded_tuple' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking InternalComponentTuples
+StrictHomogeneity/InternalComponentTuples.lean:10:16: warning: unused variable `i`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+StrictHomogeneity/InternalComponentTuples.lean:30:6: warning: unused variable `x`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+StrictHomogeneity/InternalComponentTuples.lean:30:8: warning: unused variable `y`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'StrictHomogeneity.InternalModelTheory.ComponentTuple.has_coherent' depends on axioms: [propext, Quot.sound]
+Checking InternalMonsterChain
+'StrictHomogeneity.InternalModelTheory.MonsterState.add_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking InternalMonsterCoverage
+StrictHomogeneity/InternalMonsterCoverage.lean:45:68: warning: unused variable `h`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+StrictHomogeneity/InternalMonsterCoverage.lean:67:0: warning: automatically included section variable(s) unused in theorem `StrictHomogeneity.InternalModelTheory.MonsterState.enum_exhaustive`:
+  [Nonempty M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+StrictHomogeneity/InternalMonsterCoverage.lean:85:0: warning: automatically included section variable(s) unused in theorem `StrictHomogeneity.InternalModelTheory.MonsterState.closed_component`:
+  [Nonempty M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+StrictHomogeneity/InternalMonsterCoverage.lean:111:74: warning: unused variable `c`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'StrictHomogeneity.InternalModelTheory.MonsterState.moveLaws_of_saturation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.InternalModelTheory.MonsterState.problem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.InternalModelTheory.MonsterState.initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking InternalMonsterLimit
+'StrictHomogeneity.InternalModelTheory.hullUnion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.InternalModelTheory.MonsterState.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking InternalBoffaMonster
+'StrictHomogeneity.InternalModelTheory.saturatedBoffa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.InternalModelTheory.seed_in_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking InternalHierarchyHull
+'StrictHomogeneity.InternalModelTheory.hull_pure_elementary' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking InternalGlobalConstruction
+StrictHomogeneity/InternalGlobalConstruction.lean:49:0: warning: automatically included section variable(s) unused in theorem `StrictHomogeneity.RealEmpty.final_succ_closed`:
+  [InternalModelTheory.L.Structure M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [InternalModelTheory.L.Structure M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+StrictHomogeneity/InternalGlobalConstruction.lean:56:0: warning: automatically included section variable(s) unused in theorem `StrictHomogeneity.RealEmpty.final_tier_mem`:
+  [InternalModelTheory.L.Structure M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [InternalModelTheory.L.Structure M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+StrictHomogeneity/InternalGlobalConstruction.lean:62:0: warning: automatically included section variable(s) unused in theorem `StrictHomogeneity.RealEmpty.final_empty_mem`:
+  [InternalModelTheory.L.Structure M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [InternalModelTheory.L.Structure M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'StrictHomogeneity.RealEmpty.global_covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.finalStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.finalStep_coherent' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking InternalGlobalFunction
+StrictHomogeneity/InternalGlobalFunction.lean:11:0: warning: automatically included section variable(s) unused in theorem `StrictHomogeneity.RealEmpty.final_pure`:
+  [InternalModelTheory.L.Structure M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [InternalModelTheory.L.Structure M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'StrictHomogeneity.RealEmpty.finalF_coherence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.finalF_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.finalF_tier' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking InternalFinalIndex
+StrictHomogeneity/InternalFinalIndex.lean:35:11: warning: unused variable `i`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+StrictHomogeneity/InternalFinalIndex.lean:36:12: warning: unused variable `i`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+StrictHomogeneity/InternalFinalIndex.lean:38:0: warning: automatically included section variable(s) unused in theorem `StrictHomogeneity.RealEmpty.finalZero_empty`:
+  [InternalModelTheory.L.Structure M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [InternalModelTheory.L.Structure M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+StrictHomogeneity/InternalFinalIndex.lean:42:0: warning: automatically included section variable(s) unused in theorem `StrictHomogeneity.RealEmpty.recoded_succ`:
+  [InternalModelTheory.L.Structure M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [InternalModelTheory.L.Structure M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+StrictHomogeneity/InternalFinalIndex.lean:109:0: warning: automatically included section variable(s) unused in theorem `StrictHomogeneity.RealEmpty.finalPair_spec`:
+  [InternalModelTheory.L.Structure M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [InternalModelTheory.L.Structure M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+StrictHomogeneity/InternalFinalIndex.lean:114:0: warning: automatically included section variable(s) unused in theorem `StrictHomogeneity.RealEmpty.rOrdered_inj`:
+  [InternalModelTheory.L.Structure M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [InternalModelTheory.L.Structure M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'StrictHomogeneity.RealEmpty.finalOmega_least' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.finalPGraph_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.finalEGraph_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking InternalFinalEndpoint
+StrictHomogeneity/InternalFinalEndpoint.lean:127:0: warning: automatically included section variable(s) unused in theorem `StrictHomogeneity.RealEmpty.final_pred_mem`:
+  [InternalModelTheory.L.Structure M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [InternalModelTheory.L.Structure M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'StrictHomogeneity.RealEmpty.final_interprets_NF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.hierarchy_of_hull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.boffa_to_internal_hierarchy' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking InternalExactFO
+StrictHomogeneity/InternalExactFO.lean:131:19: warning: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵F̵u̵n̵c̵t̵i̵o̵n̵.̵c̵o̵m̵p̵_̵d̵e̵f̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'StrictHomogeneity.RealEmpty.InternalExact.boffa_to_internal_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.RealEmpty.InternalExact.end_to_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking InternalInterpretation
+StrictHomogeneity/InternalInterpretation.lean:80:18: warning: This simp argument is unused:
+  Term.realize
+
+Hint: Omit it from the simp argument list.
+  simp [̵r̵v̵,̵c̵,̵r̵a̵w̵C̵,̵T̵e̵r̵m̵.̵r̵e̵a̵l̵i̵z̵e̵]̵[̲r̲v̲,̲ ̲c̲,̲ ̲r̲a̲w̲C̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'StrictHomogeneity.RealEmpty.InternalExact.exact_interprets_NF' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.RealEmpty.InternalExact.internal_exact_to_NF' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking InternalReducedFO
+Checking RankSemantics
+Checking InternalSimpleFO
+Checking InternalTCObstruction
+'StrictHomogeneity.RealEmpty.InternalTCObstruction.empty_descendant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.RealEmpty.InternalTCObstruction.propagate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.InternalTCObstruction.inconsistent_core' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.RealEmpty.InternalTCObstruction.unsatisfiable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking InternalTCConsistency
+StrictHomogeneity/InternalTCConsistency.lean:187:0: warning: automatically included section variable(s) unused in theorem `StrictHomogeneity.RealEmpty.recoded_empty_edge`:
+  [InternalModelTheory.L.Structure M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [InternalModelTheory.L.Structure M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+StrictHomogeneity/InternalTCConsistency.lean:255:28: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+StrictHomogeneity/InternalTCConsistency.lean:260:32: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'StrictHomogeneity.RealEmpty.internal_tc_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.final_empty_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.InternalTCConsistency.boffa_to_revised' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.RealEmpty.InternalTCConsistency.boffa_to_revised_hierarchy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking IntegerHierarchy
+StrictHomogeneity/IntegerHierarchy.lean:166:11: warning: unused variable `i`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+StrictHomogeneity/IntegerHierarchy.lean:166:13: warning: unused variable `j`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'StrictHomogeneity.RealEmpty.IntegerHierarchy.boffa_to_integer_and_NF' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.RealEmpty.IntegerHierarchy.boffa_to_consistency' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking IntegerObstruction
+'StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.infinitely_many_extra' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking IntegerAudits
+StrictHomogeneity/IntegerAudits.lean:70:7: warning: unused variable `i`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+StrictHomogeneity/IntegerAudits.lean:70:9: warning: unused variable `j`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+StrictHomogeneity/IntegerAudits.lean:70:13: warning: unused variable `x`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+StrictHomogeneity/IntegerAudits.lean:73:12: warning: unused variable `u`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Checking IntegerOrdinals
+'StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.no_unbounded_finite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.well_order_finite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.ordCode_equiv_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.canonicalEquiv_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.canonical_iff_code' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.no_set_of_canonical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.coherent_ordinal_finite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.weak_ordinal_not_linear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking IntegerOrdinalAudits
+Checking InternalOverlap
+'StrictHomogeneity.RealEmpty.InternalOverlap.adjacent_disjoint' depends on axioms: [propext, Classical.choice]
+'StrictHomogeneity.RealEmpty.InternalOverlap.base_nonempty_objects' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.RealEmpty.InternalOverlap.overlap_member_transport' does not depend on any axioms
+'StrictHomogeneity.RealEmpty.InternalOverlap.foundation_reduction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.RealEmpty.InternalOverlap.overlap_set_exists' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.RealEmpty.InternalOverlap.foundation_reduction_internal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.RealEmpty.InternalOverlap.intersection_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.Untagged.ZFKit.NatDomain.boffa_not_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.WeakBoffa.ascending' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.Marked.disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.Marked.recodes_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.Marked.singleF_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.Marked.Hierarchy.predication' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.Marked.Hierarchy.comprehension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.Marked.Exact.boffa_to_marked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.Marked.Exact.interpret_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.Marked.Exact.interpreted_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.Marked.Exact.marked_to_NF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.Marked.Exact.boffa_to_marked_and_NF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.Marked.Rank.final' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.def_g' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.def_h' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.r_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.r_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.r_sep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.r_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.r_foundation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.r_infinity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.coherence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.Exact.boffa_to_hierarchy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.Exact.interpret_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.Exact.shift_tier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.Exact.interpreted_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.Exact.final' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.Exact.shift_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.Untagged.ZFKit.NatDomain.recValue_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.Untagged.ZFKit.NatDomain.recValue_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.Untagged.ZFKit.NatDomain.uniform_of_twisted_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.Untagged.ZFKit.NatDomain.powAt_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.Untagged.ZFKit.NatDomain.powAt_equino' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.Untagged.ZFKit.NatDomain.powAt_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.Untagged.ZFKit.NatDomain.all_internal_ambiguity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.RealEmpty.internal_tier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.internal_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.internal_equino' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.internal_p_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.internal_e_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.internal_boffa_ambiguity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.allF_coherence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.allF_tier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.allF_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.allF_interprets_NF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.InternalModelTheory.realize_type' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.InternalModelTheory.SFml.extend_tuple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.InternalModelTheory.SFml.component_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.InternalModelTheory.SourceComponents.source_component_ambiguity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.InternalModelTheory.SourceComponents.full_component_ambiguity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.InternalModelTheory.limitElementary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.InternalModelTheory.realize_type_countable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.InternalModelTheory.extend_tuple_countable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.RealEmpty.union_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.shiftOfCoveredChain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.InternalModelTheory.first_component_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.windowRec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.sat_iso_rel' depends on axioms: [propext, Quot.sound]
+'StrictHomogeneity.RealEmpty.windowRec_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.recoded_window_ambiguity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.full_recoded_component_ambiguity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.InternalModelTheory.CoveringProblem.chain_covers' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.InternalModelTheory.recoded_elementary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.InternalModelTheory.SFml.recoded_typed_transport' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.InternalModelTheory.recoding_definable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.InternalModelTheory.SFml.extend_recoded_tuple' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.InternalModelTheory.graphTotal_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.InternalModelTheory.graphValue_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.InternalModelTheory.recoded_graphs_definable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.InternalModelTheory.ultrapower_countablySaturated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.InternalModelTheory.SFml.sfml_countable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.InternalModelTheory.component_countable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.InternalModelTheory.SFml.saturated_recoded_tuple' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.InternalModelTheory.ComponentTuple.has_coherent' depends on axioms: [propext, Quot.sound]
+'StrictHomogeneity.InternalModelTheory.MonsterState.add_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.InternalModelTheory.MonsterState.moveLaws_of_saturation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.InternalModelTheory.MonsterState.problem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.InternalModelTheory.MonsterState.initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.InternalModelTheory.hullUnion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.InternalModelTheory.MonsterState.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.InternalModelTheory.saturatedBoffa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.InternalModelTheory.seed_in_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.InternalModelTheory.hull_pure_elementary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.global_covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.finalStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.finalStep_coherent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.finalF_coherence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.finalF_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.finalF_tier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.finalOmega_least' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.finalPGraph_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.finalEGraph_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.final_interprets_NF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.hierarchy_of_hull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.boffa_to_internal_hierarchy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.InternalExact.boffa_to_internal_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.RealEmpty.InternalExact.end_to_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.InternalExact.exact_interprets_NF' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.RealEmpty.InternalExact.internal_exact_to_NF' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.RealEmpty.InternalReduced.only_unary_function' does not depend on any axioms
+'StrictHomogeneity.RealEmpty.InternalReduced.eval_hierarchy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.InternalReduced.core_of_hierarchy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.RealEmpty.InternalReduced.reduced_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.InternalReduced.expand_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.InternalReduced.reduced_expands' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.InternalReduced.reduced_interprets_NF' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.RealEmpty.InternalReduced.boffa_to_reduced' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.RealEmpty.InternalReduced.reduced_to_internal_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.RealEmpty.InternalReduced.internal_exact_to_reduced' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.RealEmpty.InternalReduced.satisfiable_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.InternalReduced.reduced_to_NF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.InternalReduced.end_to_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.Marked.Rank.rankCmp_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.Marked.Rank.eval_historyF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.Marked.Rank.histories_agree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.Marked.Rank.level_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.Marked.Rank.ordinal_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.Marked.Rank.level_exists_unique_of_ZF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.Marked.Rank.transitive_container' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.Marked.Rank.rank_exists_unique_of_ZF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.Marked.Rank.mem_level_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.Marked.Rank.rankCmp_iff_rank_mem_of_ZF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.Marked.Rank.rankCmp_ordinary_of_ZF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.InternalSimple.eval_hierarchy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.InternalSimple.predecessor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.InternalSimple.successor_inj' depends on axioms: [Classical.choice]
+'StrictHomogeneity.RealEmpty.InternalSimple.shift_injective' depends on axioms: [propext, Classical.choice]
+'StrictHomogeneity.RealEmpty.InternalSimple.shift_coherence' does not depend on any axioms
+'StrictHomogeneity.RealEmpty.InternalSimple.shift_tier' depends on axioms: [propext]
+'StrictHomogeneity.RealEmpty.InternalSimple.shift_empty' does not depend on any axioms
+'StrictHomogeneity.RealEmpty.InternalSimple.complete_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.InternalSimple.simplify_core' does not depend on any axioms
+'StrictHomogeneity.RealEmpty.InternalSimple.simpler_to_old' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.InternalSimple.old_to_simpler' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.InternalSimple.models_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.InternalSimple.satisfiable_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.InternalSimple.interprets_NF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.InternalSimple.boffa_to_simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.InternalSimple.simple_to_NF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.InternalSimple.end_to_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.InternalTCObstruction.eval_hierarchy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.RealEmpty.InternalTCObstruction.empty_descendant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.RealEmpty.InternalTCObstruction.predecessor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.RealEmpty.InternalTCObstruction.propagate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.InternalTCObstruction.inconsistent_core' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.RealEmpty.InternalTCObstruction.no_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.InternalTCObstruction.unsatisfiable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.RealEmpty.baseMap_eq_tag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.base_out_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.base_sub_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.all_out_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.lower_tier_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.tier_member_container' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.internal_tc_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.final_tc_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.recoded_empty_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.final_empty_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.InternalTCConsistency.final_realize' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.RealEmpty.InternalTCConsistency.boffa_to_revised' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.RealEmpty.InternalTCConsistency.boffa_to_revised_hierarchy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.RealEmpty.IntegerHierarchy.boffa_to_integer_and_NF' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.RealEmpty.IntegerHierarchy.boffa_to_consistency' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.infinitely_many_extra' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.RealEmpty.IntegerHierarchy.auditD1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.IntegerHierarchy.auditD2' depends on axioms: [propext, Quot.sound]
+'StrictHomogeneity.RealEmpty.IntegerHierarchy.auditD3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.IntegerHierarchy.auditD4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.IntegerHierarchy.auditD5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.IntegerHierarchy.auditD6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.IntegerHierarchy.auditD7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.IntegerHierarchy.hostile_unique_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.RealEmpty.IntegerHierarchy.hostile_global_automorphism' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.RealEmpty.IntegerHierarchy.disjoint_from_tc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.no_unbounded_finite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.well_order_finite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.ordCode_equiv_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.canonicalEquiv_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.canonical_iff_code' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.no_set_of_canonical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.coherent_ordinal_finite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.weak_ordinal_not_linear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.RealEmpty.IntegerHierarchy.auditO1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.IntegerHierarchy.auditO2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.IntegerHierarchy.auditO3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.IntegerHierarchy.auditO4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.IntegerHierarchy.auditO5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.IntegerHierarchy.auditO6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.IntegerHierarchy.auditO7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.IntegerHierarchy.hostile_omega_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.RealEmpty.IntegerHierarchy.hostile_weak_linearity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.RealEmpty.IntegerHierarchy.hostile_ambient_ordinal_collection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.RealEmpty.InternalOverlap.adjacent_disjoint' depends on axioms: [propext, Classical.choice]
+'StrictHomogeneity.RealEmpty.InternalOverlap.base_nonempty_objects' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.RealEmpty.InternalOverlap.overlap_member_transport' does not depend on any axioms
+'StrictHomogeneity.RealEmpty.InternalOverlap.foundation_reduction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.RealEmpty.InternalOverlap.overlap_set_exists' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.RealEmpty.InternalOverlap.foundation_reduction_internal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.RealEmpty.InternalOverlap.intersection_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS StrictHomogeneity.Untagged.ZFKit.NatDomain.boffa_not_finite ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.WeakBoffa.ascending ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.Marked.disjoint ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.Marked.recodes_mem ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.Marked.singleF_step ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.Marked.Hierarchy.predication ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.Marked.Hierarchy.comprehension ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.Marked.Exact.boffa_to_marked ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.Marked.Exact.interpret_model ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.Marked.Exact.interpreted_empty ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.Marked.Exact.marked_to_NF ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.Marked.Exact.boffa_to_marked_and_NF ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.Marked.Rank.final ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.def_g ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.def_h ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.r_ext ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.r_power ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.r_sep ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.r_rep ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.r_foundation ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.r_infinity ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.disjoint ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.coherence ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.Exact.boffa_to_hierarchy ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.Exact.interpret_model ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.Exact.shift_tier ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.Exact.interpreted_empty ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.Exact.final ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.Exact.shift_empty ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.Untagged.ZFKit.NatDomain.recValue_unique ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.Untagged.ZFKit.NatDomain.recValue_step ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.Untagged.ZFKit.NatDomain.uniform_of_twisted_shift ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.Untagged.ZFKit.NatDomain.powAt_graph ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.Untagged.ZFKit.NatDomain.powAt_equino ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.Untagged.ZFKit.NatDomain.powAt_shift ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.Untagged.ZFKit.NatDomain.all_internal_ambiguity ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.internal_tier ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.internal_disjoint ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.internal_equino ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.internal_p_graph ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.internal_e_graph ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.internal_boffa_ambiguity ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.allF_coherence ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.allF_tier ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.allF_empty ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.allF_interprets_NF ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.InternalModelTheory.realize_type ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.InternalModelTheory.SFml.extend_tuple ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.InternalModelTheory.SFml.component_closed ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.InternalModelTheory.SourceComponents.source_component_ambiguity ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.InternalModelTheory.SourceComponents.full_component_ambiguity ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.InternalModelTheory.limitElementary ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.InternalModelTheory.realize_type_countable ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.InternalModelTheory.extend_tuple_countable ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.union_good ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.shiftOfCoveredChain ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.InternalModelTheory.first_component_move ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.windowRec ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.sat_iso_rel ['Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.windowRec_mem ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.recoded_window_ambiguity ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.full_recoded_component_ambiguity ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.InternalModelTheory.CoveringProblem.chain_covers ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.InternalModelTheory.recoded_elementary ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.InternalModelTheory.SFml.recoded_typed_transport ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.InternalModelTheory.recoding_definable ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.InternalModelTheory.SFml.extend_recoded_tuple ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.InternalModelTheory.graphTotal_transport ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.InternalModelTheory.graphValue_transport ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.InternalModelTheory.recoded_graphs_definable ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.InternalModelTheory.ultrapower_countablySaturated ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.InternalModelTheory.SFml.sfml_countable ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.InternalModelTheory.component_countable ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.InternalModelTheory.SFml.saturated_recoded_tuple ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.InternalModelTheory.ComponentTuple.has_coherent ['Quot.sound', 'propext']
+PASS StrictHomogeneity.InternalModelTheory.MonsterState.add_pair ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.InternalModelTheory.MonsterState.moveLaws_of_saturation ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.InternalModelTheory.MonsterState.problem ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.InternalModelTheory.MonsterState.initial ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.InternalModelTheory.hullUnion ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.InternalModelTheory.MonsterState.cover ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.InternalModelTheory.saturatedBoffa ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.InternalModelTheory.seed_in_model ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.InternalModelTheory.hull_pure_elementary ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.global_covered ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.finalStep ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.finalStep_coherent ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.finalF_coherence ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.finalF_empty ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.finalF_tier ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.finalOmega_least ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.finalPGraph_spec ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.finalEGraph_spec ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.final_interprets_NF ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.hierarchy_of_hull ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.boffa_to_internal_hierarchy ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.InternalExact.boffa_to_internal_exact ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.InternalExact.end_to_end ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.InternalExact.exact_interprets_NF ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.InternalExact.internal_exact_to_NF ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.InternalReduced.only_unary_function []
+PASS StrictHomogeneity.RealEmpty.InternalReduced.eval_hierarchy ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.InternalReduced.core_of_hierarchy ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.InternalReduced.reduced_model ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.InternalReduced.expand_core ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.InternalReduced.reduced_expands ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.InternalReduced.reduced_interprets_NF ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.InternalReduced.boffa_to_reduced ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.InternalReduced.reduced_to_internal_exact ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.InternalReduced.internal_exact_to_reduced ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.InternalReduced.satisfiable_iff ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.InternalReduced.reduced_to_NF ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.InternalReduced.end_to_end ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.Marked.Rank.rankCmp_eval ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.Marked.Rank.eval_historyF ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.Marked.Rank.histories_agree ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.Marked.Rank.level_unique ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.Marked.Rank.ordinal_linear ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.Marked.Rank.level_exists_unique_of_ZF ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.Marked.Rank.transitive_container ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.Marked.Rank.rank_exists_unique_of_ZF ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.Marked.Rank.mem_level_iff ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.Marked.Rank.rankCmp_iff_rank_mem_of_ZF ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.Marked.Rank.rankCmp_ordinary_of_ZF ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.InternalSimple.eval_hierarchy ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.InternalSimple.predecessor ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.InternalSimple.successor_inj ['Classical.choice']
+PASS StrictHomogeneity.RealEmpty.InternalSimple.shift_injective ['Classical.choice', 'propext']
+PASS StrictHomogeneity.RealEmpty.InternalSimple.shift_coherence []
+PASS StrictHomogeneity.RealEmpty.InternalSimple.shift_tier ['propext']
+PASS StrictHomogeneity.RealEmpty.InternalSimple.shift_empty []
+PASS StrictHomogeneity.RealEmpty.InternalSimple.complete_core ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.InternalSimple.simplify_core []
+PASS StrictHomogeneity.RealEmpty.InternalSimple.simpler_to_old ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.InternalSimple.old_to_simpler ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.InternalSimple.models_iff ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.InternalSimple.satisfiable_iff ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.InternalSimple.interprets_NF ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.InternalSimple.boffa_to_simple ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.InternalSimple.simple_to_NF ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.InternalSimple.end_to_end ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.InternalTCObstruction.eval_hierarchy ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.InternalTCObstruction.empty_descendant ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.InternalTCObstruction.predecessor ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.InternalTCObstruction.propagate ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.InternalTCObstruction.inconsistent_core ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.InternalTCObstruction.no_model ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.InternalTCObstruction.unsatisfiable ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.baseMap_eq_tag ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.base_out_safe ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.base_sub_safe ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.all_out_safe ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.lower_tier_set ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.tier_member_container ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.internal_tc_exclusion ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.final_tc_exclusion ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.recoded_empty_edge ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.final_empty_edge ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.InternalTCConsistency.final_realize ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.InternalTCConsistency.boffa_to_revised ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.InternalTCConsistency.boffa_to_revised_hierarchy ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.IntegerHierarchy.boffa_to_integer_and_NF ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.IntegerHierarchy.boffa_to_consistency ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.infinitely_many_extra ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.IntegerHierarchy.auditD1 ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.IntegerHierarchy.auditD2 ['Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.IntegerHierarchy.auditD3 ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.IntegerHierarchy.auditD4 ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.IntegerHierarchy.auditD5 ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.IntegerHierarchy.auditD6 ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.IntegerHierarchy.auditD7 ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.IntegerHierarchy.hostile_unique_empty ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.IntegerHierarchy.hostile_global_automorphism ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.IntegerHierarchy.disjoint_from_tc ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.no_unbounded_finite ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.well_order_finite ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.ordCode_equiv_order ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.canonicalEquiv_order ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.canonical_iff_code ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.no_set_of_canonical ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.coherent_ordinal_finite ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.weak_ordinal_not_linear ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.IntegerHierarchy.auditO1 ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.IntegerHierarchy.auditO2 ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.IntegerHierarchy.auditO3 ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.IntegerHierarchy.auditO4 ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.IntegerHierarchy.auditO5 ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.IntegerHierarchy.auditO6 ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.IntegerHierarchy.auditO7 ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.IntegerHierarchy.hostile_omega_order ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.IntegerHierarchy.hostile_weak_linearity ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.IntegerHierarchy.hostile_ambient_ordinal_collection ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.InternalOverlap.adjacent_disjoint ['Classical.choice', 'propext']
+PASS StrictHomogeneity.RealEmpty.InternalOverlap.base_nonempty_objects ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.InternalOverlap.overlap_member_transport []
+PASS StrictHomogeneity.RealEmpty.InternalOverlap.foundation_reduction ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.InternalOverlap.overlap_set_exists ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.InternalOverlap.foundation_reduction_internal ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.InternalOverlap.intersection_step ['Classical.choice', 'Quot.sound', 'propext']
+PASS: endpoint axiom allowlist, source and log audit.

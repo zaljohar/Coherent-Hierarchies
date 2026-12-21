@@ -1,0 +1,4 @@
+'StrictHomogeneity.RealEmpty.allF_coherence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.allF_tier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.allF_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.allF_interprets_NF' depends on axioms: [propext, Classical.choice, Quot.sound]

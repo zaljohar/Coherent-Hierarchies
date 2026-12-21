@@ -1,0 +1,4 @@
+StrictHomogeneity/InternalTypeRealization.lean:22:4: warning: 'change ψ.Realize (d ∘ v) ↔ ψ.Realize v' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'StrictHomogeneity.InternalModelTheory.realize_type' depends on axioms: [propext, Classical.choice, Quot.sound]

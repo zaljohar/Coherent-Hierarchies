@@ -1,0 +1,10 @@
+StrictHomogeneity/InternalComponentTuples.lean:10:16: warning: unused variable `i`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+StrictHomogeneity/InternalComponentTuples.lean:30:6: warning: unused variable `x`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+StrictHomogeneity/InternalComponentTuples.lean:30:8: warning: unused variable `y`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'StrictHomogeneity.InternalModelTheory.ComponentTuple.has_coherent' depends on axioms: [propext, Quot.sound]

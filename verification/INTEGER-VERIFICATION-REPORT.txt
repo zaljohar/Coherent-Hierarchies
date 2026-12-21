@@ -1,0 +1,22 @@
+Externally integer-indexed coherent hierarchy and finite coherent ordinals — verification report
+Date: 2026-12-21
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+mathlib commit: f897ebcf72cd16f89ab4577d0c826cd14afaafc7
+Clean project modules replayed at trust=0: 94
+Declarations checked against transitive axiom allowlist: 199
+PASS L1 — pinned source and toolchain
+PASS L2 — trust-zero project source replay
+PASS L3 — frozen endpoint
+PASS L4 — transitive axiom allowlist
+PASS L5 — malformed proof and finite-to-infinite mutation rejected
+Original semantic probes: 7/7
+Ordinal semantic probes: 7/7
+Adversarial mathematical probes: 5/5
+Compiler negative controls: 2/2 rejected
+PASS: 2302 declarations, 1482 project declarations, 33732 direct expression references, 504 intermodule edges.
+Source digest successfully matched after replay.
+No sorryAx or custom axiom in checked theorem closures. Standard Lean allowlist: propext, Classical.choice, Quot.sound.
+All shipped Lean modules were replayed from a clean project build directory; pinned mathlib dependency cache was reused.
+The finite-order theorem is external, not an internal ordinal statement. The original manuscript is not rewritten; see INTEGER-ORDINALS.md and INTEGER-PROOF-NOTE.md.
+This is a pinned Lean 4.24.0 source replay with project-specific five-lock protocol, not an independent paranoid comparator run.
+GitHub Actions and Pages artifacts are supplied; no remote GitHub deployment was performed.

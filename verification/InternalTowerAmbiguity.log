@@ -1,0 +1,9 @@
+StrictHomogeneity/InternalTowerAmbiguity.lean:12:0: warning: automatically included section variable(s) unused in theorem `StrictHomogeneity.Untagged.ZFKit.powerStep_unique`:
+  [Nonempty M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'StrictHomogeneity.Untagged.ZFKit.NatDomain.powAt_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.Untagged.ZFKit.NatDomain.powAt_equino' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.Untagged.ZFKit.NatDomain.powAt_shift' depends on axioms: [propext, Classical.choice, Quot.sound]

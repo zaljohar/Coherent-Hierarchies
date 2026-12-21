@@ -1,0 +1,18 @@
+StrictHomogeneity/EmptyHierarchy.lean:28:0: warning: automatically included section variable(s) unused in theorem `StrictHomogeneity.RealEmpty.fixed_pair_inj`:
+  [Nonempty M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+StrictHomogeneity/EmptyHierarchy.lean:154:29: warning: unused variable `x`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+StrictHomogeneity/EmptyHierarchy.lean:154:31: warning: unused variable `y`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+StrictHomogeneity/EmptyHierarchy.lean:156:25: warning: unused variable `x`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+StrictHomogeneity/EmptyHierarchy.lean:156:27: warning: unused variable `y`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`

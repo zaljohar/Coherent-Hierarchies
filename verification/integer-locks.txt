@@ -1,0 +1,5 @@
+PASS L1 — pinned source and toolchain
+PASS L2 — trust-zero project source replay
+PASS L3 — frozen endpoint
+PASS L4 — transitive axiom allowlist
+PASS L5 — malformed proof and finite-to-infinite mutation rejected

@@ -1,0 +1,10 @@
+'StrictHomogeneity.RealEmpty.InternalTCObstruction.empty_descendant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.RealEmpty.InternalTCObstruction.propagate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.InternalTCObstruction.inconsistent_core' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.RealEmpty.InternalTCObstruction.unsatisfiable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

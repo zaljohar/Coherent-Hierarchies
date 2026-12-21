@@ -1,0 +1,13 @@
+StrictHomogeneity/InternalRecodedWindows.lean:71:0: warning: automatically included section variable(s) unused in theorem `StrictHomogeneity.RealEmpty.sat_iso_rel`:
+  [Nonempty M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'StrictHomogeneity.RealEmpty.windowRec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.sat_iso_rel' depends on axioms: [propext, Quot.sound]
+'StrictHomogeneity.RealEmpty.windowRec_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.recoded_window_ambiguity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.full_recoded_component_ambiguity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,17 @@
+'StrictHomogeneity.RealEmpty.InternalOverlap.adjacent_disjoint' depends on axioms: [propext, Classical.choice]
+'StrictHomogeneity.RealEmpty.InternalOverlap.base_nonempty_objects' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.RealEmpty.InternalOverlap.overlap_member_transport' does not depend on any axioms
+'StrictHomogeneity.RealEmpty.InternalOverlap.foundation_reduction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.RealEmpty.InternalOverlap.overlap_set_exists' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.RealEmpty.InternalOverlap.foundation_reduction_internal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.RealEmpty.InternalOverlap.intersection_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

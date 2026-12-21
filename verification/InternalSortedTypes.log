@@ -1,0 +1,8 @@
+StrictHomogeneity/InternalSortedTypes.lean:70:38: warning: This simp argument is unused:
+  Term.realize
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵T̵e̵r̵m̵.̵r̵e̵a̵l̵i̵z̵e̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'StrictHomogeneity.InternalModelTheory.SFml.extend_tuple' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,21 @@
+StrictHomogeneity/InternalGlobalConstruction.lean:49:0: warning: automatically included section variable(s) unused in theorem `StrictHomogeneity.RealEmpty.final_succ_closed`:
+  [InternalModelTheory.L.Structure M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [InternalModelTheory.L.Structure M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+StrictHomogeneity/InternalGlobalConstruction.lean:56:0: warning: automatically included section variable(s) unused in theorem `StrictHomogeneity.RealEmpty.final_tier_mem`:
+  [InternalModelTheory.L.Structure M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [InternalModelTheory.L.Structure M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+StrictHomogeneity/InternalGlobalConstruction.lean:62:0: warning: automatically included section variable(s) unused in theorem `StrictHomogeneity.RealEmpty.final_empty_mem`:
+  [InternalModelTheory.L.Structure M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [InternalModelTheory.L.Structure M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'StrictHomogeneity.RealEmpty.global_covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.finalStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.finalStep_coherent' depends on axioms: [propext, Classical.choice, Quot.sound]

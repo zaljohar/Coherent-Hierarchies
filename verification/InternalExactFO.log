@@ -1,0 +1,11 @@
+StrictHomogeneity/InternalExactFO.lean:131:19: warning: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵F̵u̵n̵c̵t̵i̵o̵n̵.̵c̵o̵m̵p̵_̵d̵e̵f̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'StrictHomogeneity.RealEmpty.InternalExact.boffa_to_internal_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.RealEmpty.InternalExact.end_to_end' depends on axioms: [propext, Classical.choice, Quot.sound]

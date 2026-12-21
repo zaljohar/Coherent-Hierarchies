@@ -1,0 +1,23 @@
+StrictHomogeneity/InternalMonsterCoverage.lean:45:68: warning: unused variable `h`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+StrictHomogeneity/InternalMonsterCoverage.lean:67:0: warning: automatically included section variable(s) unused in theorem `StrictHomogeneity.InternalModelTheory.MonsterState.enum_exhaustive`:
+  [Nonempty M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+StrictHomogeneity/InternalMonsterCoverage.lean:85:0: warning: automatically included section variable(s) unused in theorem `StrictHomogeneity.InternalModelTheory.MonsterState.closed_component`:
+  [Nonempty M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+StrictHomogeneity/InternalMonsterCoverage.lean:111:74: warning: unused variable `c`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'StrictHomogeneity.InternalModelTheory.MonsterState.moveLaws_of_saturation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.InternalModelTheory.MonsterState.problem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.InternalModelTheory.MonsterState.initial' depends on axioms: [propext, Classical.choice, Quot.sound]

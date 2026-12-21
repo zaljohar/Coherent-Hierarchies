@@ -1,0 +1,7 @@
+'StrictHomogeneity.InternalModelTheory.SFml.component_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.InternalModelTheory.SourceComponents.source_component_ambiguity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.InternalModelTheory.SourceComponents.full_component_ambiguity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

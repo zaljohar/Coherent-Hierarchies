@@ -1,0 +1,12 @@
+StrictHomogeneity/InternalEmptyTiers.lean:265:25: warning: This simp argument is unused:
+  dif_pos hi
+
+Hint: Omit it from the simp argument list.
+  s̵i̵m̵p̵ ̵o̵n̵l̵y̵ ̵[̵p̵G̵r̵a̵p̵h̵M̵a̵p̵,̵d̵i̵f̵_̵p̵o̵s̵ ̵h̵i̵,̵h̵i̵,̵n̵o̵t̵_̵t̵r̵u̵e̵_̵e̵q̵_̵f̵a̵l̵s̵e̵,̵f̵a̵l̵s̵e̵_̵a̵n̵d̵,̵o̵r̵_̵f̵a̵l̵s̵e̵,̵t̵r̵u̵e̵_̵a̵n̵d̵]̵s̲i̲m̲p̲ ̲o̲n̲l̲y̲ ̲[̲p̲G̲r̲a̲p̲h̲M̲a̲p̲,̲ ̲h̲i̲,̲ ̲n̲o̲t̲_̲t̲r̲u̲e̲_̲e̲q̲_̲f̲a̲l̲s̲e̲,̲ ̲f̲a̲l̲s̲e̲_̲a̲n̲d̲,̲ ̲o̲r̲_̲f̲a̲l̲s̲e̲,̲ ̲t̲r̲u̲e̲_̲a̲n̲d̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'StrictHomogeneity.RealEmpty.internal_tier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.internal_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.internal_equino' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.internal_p_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.internal_e_graph' depends on axioms: [propext, Classical.choice, Quot.sound]

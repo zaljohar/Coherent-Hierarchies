@@ -1,0 +1,1 @@
+'StrictHomogeneity.RealEmpty.internal_boffa_ambiguity' depends on axioms: [propext, Classical.choice, Quot.sound]

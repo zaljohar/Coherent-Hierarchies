@@ -1,0 +1,5 @@
+'StrictHomogeneity.InternalModelTheory.graphTotal_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.InternalModelTheory.graphValue_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.InternalModelTheory.recoded_graphs_definable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

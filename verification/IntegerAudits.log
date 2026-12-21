@@ -1,0 +1,12 @@
+StrictHomogeneity/IntegerAudits.lean:70:7: warning: unused variable `i`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+StrictHomogeneity/IntegerAudits.lean:70:9: warning: unused variable `j`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+StrictHomogeneity/IntegerAudits.lean:70:13: warning: unused variable `x`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+StrictHomogeneity/IntegerAudits.lean:73:12: warning: unused variable `u`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`

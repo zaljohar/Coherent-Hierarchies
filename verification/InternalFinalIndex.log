@@ -1,0 +1,33 @@
+StrictHomogeneity/InternalFinalIndex.lean:35:11: warning: unused variable `i`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+StrictHomogeneity/InternalFinalIndex.lean:36:12: warning: unused variable `i`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+StrictHomogeneity/InternalFinalIndex.lean:38:0: warning: automatically included section variable(s) unused in theorem `StrictHomogeneity.RealEmpty.finalZero_empty`:
+  [InternalModelTheory.L.Structure M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [InternalModelTheory.L.Structure M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+StrictHomogeneity/InternalFinalIndex.lean:42:0: warning: automatically included section variable(s) unused in theorem `StrictHomogeneity.RealEmpty.recoded_succ`:
+  [InternalModelTheory.L.Structure M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [InternalModelTheory.L.Structure M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+StrictHomogeneity/InternalFinalIndex.lean:109:0: warning: automatically included section variable(s) unused in theorem `StrictHomogeneity.RealEmpty.finalPair_spec`:
+  [InternalModelTheory.L.Structure M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [InternalModelTheory.L.Structure M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+StrictHomogeneity/InternalFinalIndex.lean:114:0: warning: automatically included section variable(s) unused in theorem `StrictHomogeneity.RealEmpty.rOrdered_inj`:
+  [InternalModelTheory.L.Structure M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [InternalModelTheory.L.Structure M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'StrictHomogeneity.RealEmpty.finalOmega_least' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.finalPGraph_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.finalEGraph_spec' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,12 @@
+StrictHomogeneity/IntegerHierarchy.lean:166:11: warning: unused variable `i`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+StrictHomogeneity/IntegerHierarchy.lean:166:13: warning: unused variable `j`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'StrictHomogeneity.RealEmpty.IntegerHierarchy.boffa_to_integer_and_NF' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StrictHomogeneity.RealEmpty.IntegerHierarchy.boffa_to_consistency' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
