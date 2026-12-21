@@ -1,0 +1,5 @@
+PASS StrictHomogeneity.RealEmpty.IntegerHierarchy.hostile_unique_empty ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.IntegerHierarchy.hostile_global_automorphism ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.IntegerHierarchy.hostile_omega_order ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.IntegerHierarchy.hostile_weak_linearity ['Classical.choice', 'Quot.sound', 'propext']
+PASS StrictHomogeneity.RealEmpty.IntegerHierarchy.hostile_ambient_ordinal_collection ['Classical.choice', 'Quot.sound', 'propext']

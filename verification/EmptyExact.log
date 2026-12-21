@@ -1,0 +1,18 @@
+StrictHomogeneity/EmptyExact.lean:232:0: warning: automatically included section variable(s) unused in theorem `StrictHomogeneity.RealEmpty.Exact.shift_tier`:
+  [Nonempty M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+StrictHomogeneity/EmptyExact.lean:253:0: warning: automatically included section variable(s) unused in theorem `StrictHomogeneity.RealEmpty.Exact.shift_empty`:
+  [Nonempty M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'StrictHomogeneity.RealEmpty.Exact.boffa_to_hierarchy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.Exact.interpret_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.Exact.final' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.Exact.shift_tier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.Exact.interpreted_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrictHomogeneity.RealEmpty.Exact.shift_empty' depends on axioms: [propext, Classical.choice, Quot.sound]

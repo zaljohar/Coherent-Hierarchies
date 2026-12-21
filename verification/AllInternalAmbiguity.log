@@ -1,0 +1,29 @@
+StrictHomogeneity/AllInternalAmbiguity.lean:11:0: warning: automatically included section variable(s) unused in theorem `StrictHomogeneity.ZFKitAux.auto_pair`:
+  [Nonempty M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+StrictHomogeneity/AllInternalAmbiguity.lean:112:36: warning: This simp argument is unused:
+  Fin.snoc_last (α := fun _ => ℕ) k ρ
+
+Hint: Omit it from the simp argument list.
+  simp only [Fin.snoc_last,̵ ̵F̵i̵n̵.̵s̵n̵o̵c̵_̵l̵a̵s̵t̵ ̵(̵α̵ ̵:̵=̵ ̵f̵u̵n̵ ̵_̵ ̵=̵>̵ ̵ℕ̵)̵ ̵k̵ ̵ρ̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+StrictHomogeneity/AllInternalAmbiguity.lean:123:36: warning: This simp argument is unused:
+  Fin.snoc_last (α := fun _ => ℕ) k ρ
+
+Hint: Omit it from the simp argument list.
+  simp only [Fin.snoc_last,̵ ̵F̵i̵n̵.̵s̵n̵o̵c̵_̵l̵a̵s̵t̵ ̵(̵α̵ ̵:̵=̵ ̵f̵u̵n̵ ̵_̵ ̵=̵>̵ ̵ℕ̵)̵ ̵k̵ ̵ρ̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+StrictHomogeneity/AllInternalAmbiguity.lean:166:0: warning: automatically included section variable(s) unused in theorem `StrictHomogeneity.TypedFml.sentenceAt_auto`:
+  [Nonempty M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'StrictHomogeneity.Untagged.ZFKit.NatDomain.all_internal_ambiguity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
