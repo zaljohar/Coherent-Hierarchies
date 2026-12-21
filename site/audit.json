@@ -1,0 +1,144 @@
+{
+  "root": "StrictHomogeneity.RealEmpty.IntegerHierarchy.auditO7",
+  "project": 4736,
+  "theorems": 2924,
+  "total": 15106,
+  "edges": 229771,
+  "reachable": 11373,
+  "reachableTheorems": 862,
+  "statement": "Boffa–ZF satisfiable ⇒ coherent hierarchy + full NF + ordinal results",
+  "conclusionLabel": "Hierarchy + NF + ordinals",
+  "hypotheses": [
+    {
+      "name": "hb",
+      "type": "StrictHomogeneity.Marked.Rank.BoffaZF.IsSatisfiable"
+    }
+  ],
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "hypothesisLabels": {
+    "StrictHomogeneity.Marked.Rank.BoffaZF.IsSatisfiable": "Boffa–ZF satisfiable"
+  },
+  "proofLabels": {
+    "StrictHomogeneity.RealEmpty.IntegerHierarchy.auditD7": "Hierarchy + NF + extra atoms",
+    "StrictHomogeneity.RealEmpty.IntegerHierarchy.boffa_to_integer_and_NF": "Same-model NF interpretation",
+    "StrictHomogeneity.RealEmpty.IntegerHierarchy.boffa_to_consistency": "Hierarchy satisfiability",
+    "StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.infinitely_many_extra": "Extra memberless objects",
+    "StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.coherent_ordinal_finite": "Coherent ordinals finite",
+    "StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.canonicalEquiv_order": "Canonical order type ω",
+    "StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.no_set_of_canonical": "No ambient ordinal collection",
+    "StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.weak_ordinal_not_linear": "Weak representatives not linear",
+    "StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.well_order_finite": "Well-ordered subsets finite"
+  },
+  "statuses": {
+    "definition": 1812,
+    "verified": 2924
+  },
+  "targets": [
+    "StrictHomogeneity.RealEmpty.IntegerHierarchy.auditO7",
+    "StrictHomogeneity.RealEmpty.IntegerHierarchy.boffa_to_consistency",
+    "StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.weak_ordinal_not_linear",
+    "StrictHomogeneity.RealEmpty.IntegerHierarchy.auditD1",
+    "StrictHomogeneity.RealEmpty.IntegerHierarchy.auditD2",
+    "StrictHomogeneity.RealEmpty.IntegerHierarchy.auditD3",
+    "StrictHomogeneity.RealEmpty.IntegerHierarchy.auditD4",
+    "StrictHomogeneity.RealEmpty.IntegerHierarchy.auditD5",
+    "StrictHomogeneity.RealEmpty.IntegerHierarchy.auditD6",
+    "StrictHomogeneity.RealEmpty.IntegerHierarchy.auditD7",
+    "StrictHomogeneity.RealEmpty.IntegerHierarchy.auditO1",
+    "StrictHomogeneity.RealEmpty.IntegerHierarchy.auditO2",
+    "StrictHomogeneity.RealEmpty.IntegerHierarchy.auditO3",
+    "StrictHomogeneity.RealEmpty.IntegerHierarchy.auditO4",
+    "StrictHomogeneity.RealEmpty.IntegerHierarchy.auditO5",
+    "StrictHomogeneity.RealEmpty.IntegerHierarchy.auditO6",
+    "StrictHomogeneity.RealEmpty.IntegerHierarchy.hostile_unique_empty",
+    "StrictHomogeneity.RealEmpty.IntegerHierarchy.hostile_global_automorphism",
+    "StrictHomogeneity.RealEmpty.IntegerHierarchy.hostile_omega_order",
+    "StrictHomogeneity.RealEmpty.IntegerHierarchy.hostile_weak_linearity",
+    "StrictHomogeneity.RealEmpty.IntegerHierarchy.hostile_ambient_ordinal_collection"
+  ],
+  "milestones": [
+    "StrictHomogeneity.RealEmpty.IntegerHierarchy.auditD7",
+    "StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.coherent_ordinal_finite",
+    "StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.canonicalEquiv_order",
+    "StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.no_set_of_canonical",
+    "StrictHomogeneity.RealEmpty.IntegerHierarchy.boffa_to_integer_and_NF",
+    "StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.infinitely_many_extra",
+    "StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.well_order_finite"
+  ],
+  "repo": "zaljohar/Coherent-Hierarchies",
+  "sha": "3b89b6def984680989e405242d0731cbddc1b553",
+  "projectLineLinks": 2481,
+  "overview": [
+    [
+      "StrictHomogeneity.RealEmpty.IntegerHierarchy.auditO7",
+      "StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.canonicalEquiv_order"
+    ],
+    [
+      "StrictHomogeneity.RealEmpty.IntegerHierarchy.auditO7",
+      "StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.coherent_ordinal_finite"
+    ],
+    [
+      "StrictHomogeneity.RealEmpty.IntegerHierarchy.auditO7",
+      "StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.no_set_of_canonical"
+    ],
+    [
+      "StrictHomogeneity.RealEmpty.IntegerHierarchy.auditO7",
+      "StrictHomogeneity.RealEmpty.IntegerHierarchy.auditD7"
+    ]
+  ],
+  "foundations": [
+    [
+      "Classical.propDecidable",
+      "Classical.choice"
+    ],
+    [
+      "Finite.of_injective",
+      "Classical.propDecidable"
+    ],
+    [
+      "StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.canonicalEquiv",
+      "StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.ordCode_canonical"
+    ],
+    [
+      "StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.canonicalEquiv_order",
+      "StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.ordCode_order"
+    ],
+    [
+      "StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.coherent_ordinal_finite",
+      "Finite.of_injective"
+    ],
+    [
+      "StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.ordCode_canonical",
+      "StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.ordCode_mem"
+    ],
+    [
+      "StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.ordCode_mem",
+      "funext"
+    ],
+    [
+      "StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.ordCode_order",
+      "propext"
+    ],
+    [
+      "StrictHomogeneity.RealEmpty.IntegerHierarchy.auditO7",
+      "StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.canonicalEquiv"
+    ],
+    [
+      "StrictHomogeneity.RealEmpty.IntegerHierarchy.auditO7",
+      "StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.canonicalEquiv_order"
+    ],
+    [
+      "StrictHomogeneity.RealEmpty.IntegerHierarchy.auditO7",
+      "StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.coherent_ordinal_finite"
+    ],
+    [
+      "funext",
+      "Quot.sound"
+    ]
+  ],
+  "graphSha256": "b6973dea7517c3cfa268c20da1d28b197b478a78e8c1d17d334021f714b755c0"
+}

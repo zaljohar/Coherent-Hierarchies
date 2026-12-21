@@ -2,6 +2,12 @@
 
 Relative consistency of the disjoint, externally integer-indexed hierarchy with nonempty powers and a designated memberless object at each tier, from satisfiability of Boffa–ZF. F is a total bijection, fixed on the external complement of the hierarchy; it is a membership automorphism on the hierarchy union, **not** on the whole ambient universe. Separation and Replacement are in the pure membership language. The distinguished zero outside the tiers is not the only memberless object outside them.
 
+## [Explore the interactive proof graph](https://zaljohar.github.io/Coherent-Hierarchies/)
+
+[Overview](https://zaljohar.github.io/Coherent-Hierarchies/#overview) · [Foundations](https://zaljohar.github.io/Coherent-Hierarchies/#foundation) · [Verification audit](https://zaljohar.github.io/Coherent-Hierarchies/audit.json) · [Static foundation SVG](https://zaljohar.github.io/Coherent-Hierarchies/foundations.svg)
+
+The interactive Graphviz/Viz.js explorer adapts the Hanson repository framework to the verified same-model theorem `auditO7`. Select nodes for their exact Lean types and source links, double-click to follow dependencies, use **Used by** to reverse edges, and drag/zoom or fit the diagram. The graph exposes the explicit Boffa–ZF satisfiability hypothesis, NF interpretation, and ordinal results.
+
 ## Main verified statements
 
 All are in `StrictHomogeneity.RealEmpty.IntegerHierarchy`:
@@ -22,7 +28,7 @@ The language has membership, equality, a unary F, zero, and a constant for every
 
 ## Verify
 
-Pinned Lean 4.24.0 / mathlib 4.24.0. Install Lean (elan), Python 3, and Graphviz. Run:
+Pinned Lean 4.24.0 / mathlib 4.24.0. Install Lean (elan), Python 3, Node.js/npm, and Graphviz. Run:
 
 ```sh
 lake exe cache get Mathlib.ModelTheory.Satisfiability Mathlib.ModelTheory.DirectLimit Mathlib.Tactic
@@ -35,7 +41,7 @@ Five project-specific checks: pinned sources/toolchain, trust-zero replay, indep
 
 Actions automatically upload verification logs and the offline proof explorer. Open `site/index.html` locally, or enable Pages with Settings → Pages → Source: GitHub Actions, then Settings → Secrets and variables → Actions → Variables: set `PUBLISH_PROOF_GRAPH=true`. Run the workflow on main. No deployment is attempted until this variable is set.
 
-The graph is extracted from Lean's actual compiled declaration type/value constant references, not an inferred hand-drawn proof outline. It includes the full JSON and DOT graph and an SVG projection by module. External Lean/mathlib nodes are boundaries, not recursively expanded.
+The interactive graph is extracted from the compiled Lean environment, including private and generated project declarations and recursively reachable library dependencies. Type, proof/value and structural references are distinguished. The generator compares transitive axiom sets with Lean's native axiom collector for all extracted project declarations and checks the verification receipts and reachability of the selected milestones. It emits `graph.ndjson.gz`, `audit.json` and a static, source-linked `foundations.svg`. The original JSON/DOT and module SVG are retained as secondary artifacts; their external nodes remain boundaries. This adapts the Hanson frontend and native extraction framework, not Hanson's separate independent exporter/comparator. The workflow performs a browser smoke test before publication.
 
 See `INTEGER-ORDINALS.md` for the mathematical argument and `verification/INTEGER-VERIFICATION-REPORT.txt` for the verification record. External well-foundedness is not internal well-foundedness: the ordinal theorem does not say every internally finite ordinal has a standard finite external size, nor does it exclude ordinal equivalence classes in the interpreted NF.
 
@@ -44,3 +50,4 @@ See `INTEGER-ORDINALS.md` for the mathematical argument and `verification/INTEGE
 The accompanying paper presents an alternative direct source-coded construction and a minimum path obstruction argument. The formalization instead uses the earlier verified internally indexed TC hierarchy to supply finite windows, compactness and the external patch, and a shorter finite-union-chain/Foundation proof of the extra-urelement obstruction. It verifies the same positive and negative mathematical conclusions; it does not claim that every step of the original manuscript's direct construction was formalized. See `INTEGER-PROOF-NOTE.md`.
 
 The original PDF and TeX are included for historical correspondence. They have not been revised to include the ordinal extension; the new proof is documented in INTEGER-ORDINALS.md.
+

@@ -1,0 +1,33 @@
+digraph proof {
+graph [ranksep=0.48,nodesep=0.26,pad=0.3,bgcolor="#fafbf9"];
+node [style="filled,rounded",shape=box,fontname="DejaVu Sans",fontsize=10,fontcolor="#142c3a",color="#a2b5be",margin="0.16,0.12"];
+edge [color="#738695",arrowsize=0.65,fontname="DejaVu Sans",fontsize=9];
+graph [labelloc=t,label="Boffa–ZF satisfiable ⇒ coherent hierarchy + full NF + ordinal results",fontname="DejaVu Sans Bold",fontsize=15,fontcolor="#143d38"];
+"Classical.choice" [label="Classical.choice",tooltip="Classical.choice",fillcolor="#e9e3fa",URL="https://github.com/leanprover/lean4/blob/v4.24.0/src/lean/Init/Prelude.lean#L775",target="_blank"];
+"Classical.propDecidable" [label="Classical.propDecidable",tooltip="Classical.propDecidable",fillcolor="#e5edf4",URL="https://github.com/leanprover/lean4/blob/v4.24.0/src/lean/Init/Classical.lean#L79",target="_blank"];
+"Finite.of_injective" [label="Finite.of_injective",tooltip="Finite.of_injective",fillcolor="#d6f4e7",URL="https://github.com/leanprover-community/mathlib4/blob/f897ebcf72cd16f89ab4577d0c826cd14afaafc7/Mathlib/Data/Fintype/EquivFin.lean#L176",target="_blank"];
+"Quot.sound" [label="Quot.sound",tooltip="Quot.sound",fillcolor="#e9e3fa",URL="https://github.com/leanprover/lean4/blob/v4.24.0/src/lean/Init/Core.lean#L1761",target="_blank"];
+"StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.canonicalEquiv" [label="StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.canonicalEquiv",tooltip="StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.canonicalEquiv",fillcolor="#e5edf4",URL="https://github.com/zaljohar/Coherent-Hierarchies/blob/3b89b6def984680989e405242d0731cbddc1b553/StrictHomogeneity/IntegerOrdinals.lean#L612",target="_blank"];
+"StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.canonicalEquiv_order" [label="Canonical order type ω",tooltip="StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.canonicalEquiv_order",fillcolor="#d6f4e7",URL="https://github.com/zaljohar/Coherent-Hierarchies/blob/3b89b6def984680989e405242d0731cbddc1b553/StrictHomogeneity/IntegerOrdinals.lean#L623",target="_blank"];
+"StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.coherent_ordinal_finite" [label="Coherent ordinals finite",tooltip="StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.coherent_ordinal_finite",fillcolor="#d6f4e7",URL="https://github.com/zaljohar/Coherent-Hierarchies/blob/3b89b6def984680989e405242d0731cbddc1b553/StrictHomogeneity/IntegerOrdinals.lean#L671",target="_blank"];
+"StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.ordCode_canonical" [label="StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.ordCode_canonical",tooltip="StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.ordCode_canonical",fillcolor="#d6f4e7",URL="https://github.com/zaljohar/Coherent-Hierarchies/blob/3b89b6def984680989e405242d0731cbddc1b553/StrictHomogeneity/IntegerOrdinals.lean#L548",target="_blank"];
+"StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.ordCode_mem" [label="StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.ordCode_mem",tooltip="StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.ordCode_mem",fillcolor="#d6f4e7",URL="https://github.com/zaljohar/Coherent-Hierarchies/blob/3b89b6def984680989e405242d0731cbddc1b553/StrictHomogeneity/IntegerOrdinals.lean#L447",target="_blank"];
+"StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.ordCode_order" [label="StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.ordCode_order",tooltip="StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.ordCode_order",fillcolor="#d6f4e7",URL="https://github.com/zaljohar/Coherent-Hierarchies/blob/3b89b6def984680989e405242d0731cbddc1b553/StrictHomogeneity/IntegerOrdinals.lean#L479",target="_blank"];
+"StrictHomogeneity.RealEmpty.IntegerHierarchy.auditO7" [label="Conclusion\nHierarchy + NF + ordinals",tooltip="StrictHomogeneity.RealEmpty.IntegerHierarchy.auditO7",fillcolor="#d6f4e7",URL="https://github.com/zaljohar/Coherent-Hierarchies/blob/3b89b6def984680989e405242d0731cbddc1b553/StrictHomogeneity/IntegerOrdinalAudits.lean#L82",target="_blank"];
+"funext" [label="funext",tooltip="funext",fillcolor="#d6f4e7",URL="https://github.com/leanprover/lean4/blob/v4.24.0/src/lean/Init/Core.lean#L2253",target="_blank"];
+"propext" [label="propext",tooltip="propext",fillcolor="#e9e3fa",URL="https://github.com/leanprover/lean4/blob/v4.24.0/src/lean/Init/Core.lean#L1570",target="_blank"];
+"Classical.propDecidable" -> "Classical.choice" [label="term"];
+"Finite.of_injective" -> "Classical.propDecidable" [label="term"];
+"StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.canonicalEquiv" -> "StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.ordCode_canonical" [label="term"];
+"StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.canonicalEquiv_order" -> "StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.ordCode_order" [label="term"];
+"StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.coherent_ordinal_finite" -> "Finite.of_injective" [label="term"];
+"StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.ordCode_canonical" -> "StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.ordCode_mem" [label="term"];
+"StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.ordCode_mem" -> "funext" [label="term"];
+"StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.ordCode_order" -> "propext" [label="term"];
+"StrictHomogeneity.RealEmpty.IntegerHierarchy.auditO7" -> "StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.canonicalEquiv" [label="term"];
+"StrictHomogeneity.RealEmpty.IntegerHierarchy.auditO7" -> "StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.canonicalEquiv_order" [label="term"];
+"StrictHomogeneity.RealEmpty.IntegerHierarchy.auditO7" -> "StrictHomogeneity.RealEmpty.IntegerHierarchy.Data.coherent_ordinal_finite" [label="term"];
+"funext" -> "Quot.sound" [label="term"];
+hyp [label="Boffa–ZF satisfiable",fillcolor="#ffefca",URL="https://github.com/zaljohar/Coherent-Hierarchies/blob/3b89b6def984680989e405242d0731cbddc1b553/StrictHomogeneity/IntegerOrdinalAudits.lean#L82",target="_blank"];
+"StrictHomogeneity.RealEmpty.IntegerHierarchy.auditO7" -> hyp [style=dashed,label="assumes"];
+}

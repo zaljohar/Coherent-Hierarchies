@@ -11,7 +11,7 @@ expected_mathlib=$(python3 -c 'import json; print(next(p["rev"] for p in json.lo
 actual_mathlib=$(git -C .lake/packages/mathlib rev-parse HEAD)
 test "$expected_mathlib" = "$actual_mathlib"
 printf 'mathlib commit: %s\n' "$actual_mathlib" | tee -a verification/toolchain.log
-{ find StrictHomogeneity scripts -type f \( -name '*.lean' -o -name '*.py' -o -name '*.sh' -o -name '*.txt' -o -name '*.html' \) -print0; printf '%s\0' lean-toolchain lake-manifest.json lakefile.toml StrictHomogeneity.lean FinalAudit.lean; } | sort -z | xargs -0 sha256sum > verification/source-sha256.txt
+{ find StrictHomogeneity scripts -type d -name node_modules -prune -o -type f \( -name '*.lean' -o -name '*.py' -o -name '*.sh' -o -name '*.txt' -o -name '*.html' -o -name '*.js' -o -name '*.css' -o -name '*.svg' -o -name '*.json' \) -print0; printf '%s\0' lean-toolchain lake-manifest.json lakefile.toml StrictHomogeneity.lean FinalAudit.lean; } | sort -z | xargs -0 sha256sum > verification/source-sha256.txt
 # The generated project replay must cover every shipped source module.
 diff -u <(find StrictHomogeneity -maxdepth 1 -name '*.lean' -printf '%f\n' | sed 's/\.lean$//' | sort) <(sort scripts/modules.txt)
 echo 'PASS L1 — pinned source and toolchain' | tee verification/integer-locks.txt
@@ -73,5 +73,7 @@ grep -E "PASS $ns.hostile_(unique_empty|global_automorphism|omega_order|weak_lin
 test "$(wc -l < verification/adversarial-audits.txt)" = 5
 lake env lean --trust=0 scripts/IntegerGraph.lean
 python3 scripts/graph.py | tee verification/graph-summary.txt
+bash scripts/proofgraph/build.sh | tee verification/interactive-graph-audit.txt
 
 sha256sum -c verification/source-sha256.txt > verification/source-digest-check.txt
+
