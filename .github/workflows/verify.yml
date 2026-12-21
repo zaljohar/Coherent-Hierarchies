@@ -1,1 +1,53 @@
-
+name: Verify integer hierarchy
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Lean and Graphviz
+        run: |
+          curl --fail --silent --show-error --location https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+          sudo apt-get update && sudo apt-get install -y graphviz
+      - name: Fetch pinned mathlib cache
+        run: lake exe cache get Mathlib.ModelTheory.Satisfiability Mathlib.ModelTheory.DirectLimit Mathlib.Tactic
+      - name: Verify and generate graphs
+        run: bash scripts/verify-integer.sh
+      - name: Upload verification evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: integer-hierarchy-verification
+          path: verification/
+      - name: Upload proof explorer
+        uses: actions/upload-artifact@v4
+        with:
+          name: integer-hierarchy-dependency-graph
+          path: site/
+      - name: Upload Pages artifact (optional)
+        if: github.ref == 'refs/heads/main' && vars.PUBLISH_PROOF_GRAPH == 'true' && github.event_name != 'pull_request'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site/
+  pages:
+    if: github.ref == 'refs/heads/main' && vars.PUBLISH_PROOF_GRAPH == 'true' && github.event_name != 'pull_request'
+    needs: verify
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/configure-pages@v5
+      - name: Deploy verified proof explorer
+        id: deployment
+        uses: actions/deploy-pages@v4
